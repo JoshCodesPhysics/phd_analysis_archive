@@ -1,0 +1,2824 @@
+
+[1mRooFit v3.60 -- Developed by Wouter Verkerke and David Kirkby[0m 
+                Copyright (C) 2000-2013 NIKHEF, University of California & Stanford University
+                All rights reserved, please read http://roofit.sourceforge.net/license.txt
+
+
+ALL INPUT VARIABLES FROM CONFIG FILE:
+
+: 
+
+
+acp_params: 
+
+-1
+1
+
+b0_or_bs_signal: 
+
+false
+
+background_cut: 
+
+B0_DTF_M_Bc > 5450
+
+background_weights: 
+
+1.0
+
+columns_for_snapshot: 
+
+B0_DTF_M_Bc
+MLP
+Ds_M
+Dm_M
+
+combinatorial_parameters: 
+
+-0.005
+-0.01
+0.01
+
+cruijff_mean_sigmar_limits: 
+
+5273
+5387
+5360
+5373
+5
+10
+
+cut_info: 
+
+MLP
+>
+No Units
+B0_BKGCAT==0
+
+cut_range_values: 
+
+0
+1
+40
+
+cut_string_example: 
+
+MLP > 0.75
+
+dataloader_options: 
+
+nTrain_Signal=50000:nTrain_Background=50000:SplitMode=Random:NormMode=NumEvents:!V
+
+decay_tree: 
+
+TupleB02DsD_Ds2kkpi_D2kpipi/DecayTree
+
+events: 
+
+200000
+
+extra_mc_cut_strings: 
+
+B0_BKGCAT
+B0_DTF_CHI2 > 0 && z1_PIDK > 4 && z2_PIDK < 4 && z3_PIDK < 4 && p1_PIDK > 4 && p2_PIDK > 4 && p3_PIDK < 4 && B0_IPCHI2_OWNPV < 15 && Ds_M < 1983.34 && Ds_M > 1953.34 && Dm_M < 1884.65 && Dm_M > 1854.65
+
+extra_mc_cuts: 
+
+B0_BKGCAT==0 && B0_DTF_CHI2 > 0 && z1_PIDK > 4 && z2_PIDK < 4 && z3_PIDK < 4 && p1_PIDK > 4 && p2_PIDK > 4 && p3_PIDK < 4 && B0_IPCHI2_OWNPV < 15
+
+extra_rd_cut_string: 
+
+B0_DTF_CHI2 > 0 && Ds_M < 1983.34 && Ds_M > 1953.34 && Dm_M < 1884.65 && Dm_M > 1854.65
+
+factory_options: 
+
+!V:!Silent:Color:DrawProgressBar:Transformations=I;D;P;G
+D:AnalysisType=Classification
+
+fit_d_or_b: 
+
+false 
+
+id_branch: 
+
+p3_ID_CB
+
+initial_acp_minmaxres: 
+
+-0.9
+0.9
+0.15
+
+mc_or_rd: 
+
+false
+
+mc_path: 
+
+/eos/lhcb/user/j/jhorswil/B2DD_data/B2DD_runII_MC.root
+
+mean0: 
+
+1984
+1944
+1994
+
+mean1: 
+
+1980
+1944
+1994
+
+mva_name: 
+
+MLP
+
+observable_strings: 
+
+B0_DTF_M_Bc
+m
+m_{D_{s}D_{m}}
+MeV/c^{2}
+150
+5150
+5450
+50000
+
+outfile_name: 
+
+TMVA_B0_M_output.root
+
+output_root_dir: 
+
+/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/
+
+particle_id: 
+
+211
+
+peak_max: 
+
+5450
+
+peak_min: 
+
+5275
+
+plot_dir: 
+
+/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/saved_plots/
+
+plot_mc_and_data: 
+
+false
+
+plot_observable: 
+
+false
+
+rd_path: 
+
+/eos/lhcb/user/j/jhorswil/B2DD_data/B2DD_runII.root
+
+read_method_file: 
+
+/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/input_files/read_methods_b_select.txt
+
+samples: 
+
+1000
+
+sigma0: 
+
+6.5
+5
+21
+
+sigma1: 
+
+7.5
+5
+21
+
+signal_cut: 
+
+B0_DTF_M_Bc > 5150 && B0_DTF_M_Bc < 5450
+
+signal_weights: 
+
+1.0
+
+snap_output_dir: 
+
+/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/
+
+starting_yields: 
+
+100000
+1000000
+100000
+1000000
+
+variable_input_file: 
+
+/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/input_files/read_variables_b_select.txt
+
+verbose_int: 
+
+1
+
+weights_file: 
+
+/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/dataset/weights/b_mva_training_MLP.weights.xml
+
+yield_plot_selections: 
+
+false
+false
+false
+true
+true
+true
+
+
+Snapshot file already exists.
+
+Snapshot file already exists.
+
+Outputs saved to trees and paths:
+MLP_OutputTree
+/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_MC_OutputFile.root
+
+MLP_OutputTree
+/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+
+
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}_prelim_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}_prelim_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}_prelim_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -579805.224048566772
+Edm   = 5.29394413949973644e-05
+Nfcn  = 341
+_combinatorial_parameter_prelim	  = -0.00319107	 +/-  0.000251073	(limited)
+_combinatorial_yield_prelim	  = 8011.47	 +/-  207.307	(limited)
+b0_cruijff_yield_prelim	  = 75106.9	 +/-  285.29	(limited)
+b0_hilldini_yield_prelim	  = 12359.6	 +/-  163.067	(limited)
+b0_mean_prelim	  = 5279.89	 +/-  0.0341344	(limited)
+b0_sigmaR_prelim	  = 7.17434	 +/-  0.0257053	(limited)
+bs_extended_cruijff_yield_prelim	  = 674.327	 +/-  46.8684	(limited)
+bs_mean_prelim	  = 5367.4	 +/-  0.51425	(limited)
+bs_sigmaR_prelim	  = 6.23678	 +/-  0.494057	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.160
+
+Fit Results: 
+(status=0,FCNmin=-579805,EDM=5.22974e-05,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}_prelim_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}_prelim_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}_prelim_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model_prelim[ bs_extended_cruijff_yield_prelim * B(s)0{D(s)+,D-}_prelim ] = 0.000477587
+
+Background pdf: RooAddPdf::background_model_prelim[ b0_hilldini_yield_prelim * B0{D(s)*+{gamma0,D(s)+},D-}_prelim + _combinatorial_yield_prelim * combinatorial_background_prelim ] = 2.24885e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}_prelim_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.60179e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}_prelim_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0012627
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model_prelim_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996111
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model_prelim_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.183351
+Peak range yields (S | B): 671 | 3734
+Signal significance: 10.11
+
+Applying cut: MLP > 0
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}0_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}0_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}0_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -579805.224048566772
+Edm   = 5.29394413949973644e-05
+Nfcn  = 341
+_combinatorial_parameter0	  = -0.00319107	 +/-  0.000251073	(limited)
+_combinatorial_yield0	  = 8011.47	 +/-  207.307	(limited)
+b0_cruijff_yield0	  = 75106.9	 +/-  285.29	(limited)
+b0_hilldini_yield0	  = 12359.6	 +/-  163.067	(limited)
+b0_mean0	  = 5279.89	 +/-  0.0341344	(limited)
+b0_sigmaR0	  = 7.17434	 +/-  0.0257053	(limited)
+bs_extended_cruijff_yield0	  = 674.327	 +/-  46.8684	(limited)
+bs_mean0	  = 5367.4	 +/-  0.51425	(limited)
+bs_sigmaR0	  = 6.23678	 +/-  0.494057	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-579805,EDM=5.22974e-05,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}0_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}0_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}0_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model0[ bs_extended_cruijff_yield0 * B(s)0{D(s)+,D-}0 ] = 0.000477587
+
+Background pdf: RooAddPdf::background_model0[ b0_hilldini_yield0 * B0{D(s)*+{gamma0,D(s)+},D-}0 + _combinatorial_yield0 * combinatorial_background0 ] = 2.24885e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}0_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.60179e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}0_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0012627
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model0_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996111
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model0_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.183351
+Peak range yields (S | B): 671 | 3734
+Signal significance: 10.11
+
+Applying cut: MLP > 0.025
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}1_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}1_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}1_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -567265.758897430031
+Edm   = 0.000134306583087884018
+Nfcn  = 337
+_combinatorial_parameter1	  = -0.00405058	 +/-  0.000312189	(limited)
+_combinatorial_yield1	  = 5889.01	 +/-  194.934	(limited)
+b0_cruijff_yield1	  = 74729.3	 +/-  283.076	(limited)
+b0_hilldini_yield1	  = 12272.5	 +/-  160.778	(limited)
+b0_mean1	  = 5279.89	 +/-  0.033997	(limited)
+b0_sigmaR1	  = 7.16485	 +/-  0.0253521	(limited)
+bs_extended_cruijff_yield1	  = 709.062	 +/-  43.8706	(limited)
+bs_mean1	  = 5367.34	 +/-  0.491305	(limited)
+bs_sigmaR1	  = 6.69422	 +/-  0.460772	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.070
+
+Fit Results: 
+(status=0,FCNmin=-567266,EDM=0.000132005,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}1_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}1_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}1_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model1[ bs_extended_cruijff_yield1 * B(s)0{D(s)+,D-}1 ] = 0.00048964
+
+Background pdf: RooAddPdf::background_model1[ b0_hilldini_yield1 * B0{D(s)*+{gamma0,D(s)+},D-}1 + _combinatorial_yield1 * combinatorial_background1 ] = 2.30833e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}1_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.82577e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}1_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0010177
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model1_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996257
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model1_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.141151
+Peak range yields (S | B): 706 | 2563
+Signal significance: 12.348
+
+Applying cut: MLP > 0.05
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}2_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}2_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}2_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -562036.336865334073
+Edm   = 0.000175535247667002052
+Nfcn  = 338
+_combinatorial_parameter2	  = -0.00409872	 +/-  0.000331032	(limited)
+_combinatorial_yield2	  = 5386.95	 +/-  190.422	(limited)
+b0_cruijff_yield2	  = 74368.8	 +/-  282.05	(limited)
+b0_hilldini_yield2	  = 12244.3	 +/-  159.11	(limited)
+b0_mean2	  = 5279.88	 +/-  0.0340209	(limited)
+b0_sigmaR2	  = 7.16164	 +/-  0.0253175	(limited)
+bs_extended_cruijff_yield2	  = 683.626	 +/-  42.1796	(limited)
+bs_mean2	  = 5367.43	 +/-  0.492793	(limited)
+bs_sigmaR2	  = 6.68097	 +/-  0.462803	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-562036,EDM=0.000175812,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}2_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}2_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}2_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model2[ bs_extended_cruijff_yield2 * B(s)0{D(s)+,D-}2 ] = 0.000488229
+
+Background pdf: RooAddPdf::background_model2[ b0_hilldini_yield2 * B0{D(s)*+{gamma0,D(s)+},D-}2 + _combinatorial_yield2 * combinatorial_background2 ] = 2.37183e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}2_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.80014e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}2_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000957612
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model2_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996257
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model2_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.132481
+Peak range yields (S | B): 680 | 2335
+Signal significance: 12.3841
+
+Applying cut: MLP > 0.075
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}3_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}3_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}3_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -558025.001034390647
+Edm   = 7.05257450831631697e-05
+Nfcn  = 359
+_combinatorial_parameter3	  = -0.00418422	 +/-  0.000348773	(limited)
+_combinatorial_yield3	  = 5010.01	 +/-  188.387	(limited)
+b0_cruijff_yield3	  = 74068.3	 +/-  281.286	(limited)
+b0_hilldini_yield3	  = 12212.4	 +/-  158.05	(limited)
+b0_mean3	  = 5279.88	 +/-  0.0340411	(limited)
+b0_sigmaR3	  = 7.15787	 +/-  0.025304	(limited)
+bs_extended_cruijff_yield3	  = 699.782	 +/-  42.9714	(limited)
+bs_mean3	  = 5367.34	 +/-  0.503309	(limited)
+bs_sigmaR3	  = 6.98718	 +/-  0.481362	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-558025,EDM=7.06711e-05,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}3_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}3_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}3_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model3[ bs_extended_cruijff_yield3 * B(s)0{D(s)+,D-}3 ] = 0.000499264
+
+Background pdf: RooAddPdf::background_model3[ b0_hilldini_yield3 * B0{D(s)*+{gamma0,D(s)+},D-}3 + _combinatorial_yield3 * combinatorial_background3 ] = 2.42134e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}3_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+9.00342e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}3_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.00090943
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model3_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996336
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model3_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.125255
+Peak range yields (S | B): 696 | 2157
+Signal significance: 13.0304
+
+Applying cut: MLP > 0.1
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}4_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}4_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}4_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -554364.200779791572
+Edm   = 0.000130998386376088793
+Nfcn  = 360
+_combinatorial_parameter4	  = -0.00424568	 +/-  0.000359136	(limited)
+_combinatorial_yield4	  = 4796.03	 +/-  186.049	(limited)
+b0_cruijff_yield4	  = 73736.7	 +/-  280.499	(limited)
+b0_hilldini_yield4	  = 12175	 +/-  157.249	(limited)
+b0_mean4	  = 5279.87	 +/-  0.0340986	(limited)
+b0_sigmaR4	  = 7.15748	 +/-  0.0253183	(limited)
+bs_extended_cruijff_yield4	  = 688.914	 +/-  41.8668	(limited)
+bs_mean4	  = 5367.44	 +/-  0.489966	(limited)
+bs_sigmaR4	  = 6.83628	 +/-  0.467047	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-554364,EDM=0.000130428,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}4_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}4_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}4_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model4[ bs_extended_cruijff_yield4 * B(s)0{D(s)+,D-}4 ] = 0.000492914
+
+Background pdf: RooAddPdf::background_model4[ b0_hilldini_yield4 * B0{D(s)*+{gamma0,D(s)+},D-}4 + _combinatorial_yield4 * combinatorial_background4 ] = 2.44947e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}4_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.88682e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}4_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000881839
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model4_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996301
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model4_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.121068
+Peak range yields (S | B): 685 | 2054
+Signal significance: 13.0886
+
+Applying cut: MLP > 0.125
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}5_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}5_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}5_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -550900.070023270557
+Edm   = 2.28216460355714918e-05
+Nfcn  = 359
+_combinatorial_parameter5	  = -0.00427166	 +/-  0.000370701	(limited)
+_combinatorial_yield5	  = 4569.96	 +/-  183.789	(limited)
+b0_cruijff_yield5	  = 73445	 +/-  279.816	(limited)
+b0_hilldini_yield5	  = 12133.1	 +/-  156.256	(limited)
+b0_mean5	  = 5279.88	 +/-  0.034151	(limited)
+b0_sigmaR5	  = 7.15797	 +/-  0.0253429	(limited)
+bs_extended_cruijff_yield5	  = 688.443	 +/-  41.0773	(limited)
+bs_mean5	  = 5367.45	 +/-  0.482686	(limited)
+bs_sigmaR5	  = 6.80579	 +/-  0.452228	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-550900,EDM=2.23647e-05,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}5_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}5_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}5_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model5[ bs_extended_cruijff_yield5 * B(s)0{D(s)+,D-}5 ] = 0.000491771
+
+Background pdf: RooAddPdf::background_model5[ b0_hilldini_yield5 * B0{D(s)*+{gamma0,D(s)+},D-}5 + _combinatorial_yield5 * combinatorial_background5 ] = 2.48012e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}5_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.86578e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}5_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000853091
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model5_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996293
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model5_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.116963
+Peak range yields (S | B): 685 | 1953
+Signal significance: 13.3368
+
+Applying cut: MLP > 0.15
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}6_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}6_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}6_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -547731.393796087708
+Edm   = 0.00110922244593979896
+Nfcn  = 337
+_combinatorial_parameter6	  = -0.00431963	 +/-  0.000380785	(limited)
+_combinatorial_yield6	  = 4396.81	 +/-  182.196	(limited)
+b0_cruijff_yield6	  = 73147	 +/-  279.13	(limited)
+b0_hilldini_yield6	  = 12092.4	 +/-  155.545	(limited)
+b0_mean6	  = 5279.87	 +/-  0.0341869	(limited)
+b0_sigmaR6	  = 7.15394	 +/-  0.0253472	(limited)
+bs_extended_cruijff_yield6	  = 691.267	 +/-  40.901	(limited)
+bs_mean6	  = 5367.51	 +/-  0.48007	(limited)
+bs_sigmaR6	  = 6.83907	 +/-  0.452472	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-547731,EDM=0.00108688,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}6_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}6_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}6_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model6[ bs_extended_cruijff_yield6 * B(s)0{D(s)+,D-}6 ] = 0.000492092
+
+Background pdf: RooAddPdf::background_model6[ b0_hilldini_yield6 * B0{D(s)*+{gamma0,D(s)+},D-}6 + _combinatorial_yield6 * combinatorial_background6 ] = 2.50376e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}6_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.87204e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}6_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000830185
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model6_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996305
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model6_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.11354
+Peak range yields (S | B): 688 | 1872
+Signal significance: 13.5978
+
+Applying cut: MLP > 0.175
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}7_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}7_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}7_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -544983.122683804017
+Edm   = 0.00018991440445536022
+Nfcn  = 362
+_combinatorial_parameter7	  = -0.004481	 +/-  0.000389056	(limited)
+_combinatorial_yield7	  = 4284.44	 +/-  181.702	(limited)
+b0_cruijff_yield7	  = 72885.1	 +/-  278.539	(limited)
+b0_hilldini_yield7	  = 12032.9	 +/-  155.714	(limited)
+b0_mean7	  = 5279.87	 +/-  0.0342419	(limited)
+b0_sigmaR7	  = 7.15452	 +/-  0.0253699	(limited)
+bs_extended_cruijff_yield7	  = 690.572	 +/-  40.4854	(limited)
+bs_mean7	  = 5367.48	 +/-  0.477815	(limited)
+bs_sigmaR7	  = 6.85912	 +/-  0.448546	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-544983,EDM=0.00018901,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}7_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}7_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}7_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model7[ bs_extended_cruijff_yield7 * B(s)0{D(s)+,D-}7 ] = 0.000493195
+
+Background pdf: RooAddPdf::background_model7[ b0_hilldini_yield7 * B0{D(s)*+{gamma0,D(s)+},D-}7 + _combinatorial_yield7 * combinatorial_background7 ] = 2.5175e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}7_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.89221e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}7_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000813284
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model7_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996308
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model7_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.11031
+Peak range yields (S | B): 687 | 1799
+Signal significance: 13.7786
+
+Applying cut: MLP > 0.2
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}8_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}8_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}8_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -541819.979496096377
+Edm   = 0.000223005664402185094
+Nfcn  = 354
+_combinatorial_parameter8	  = -0.00455122	 +/-  0.000399641	(limited)
+_combinatorial_yield8	  = 4124.29	 +/-  180.09	(limited)
+b0_cruijff_yield8	  = 72584.6	 +/-  277.841	(limited)
+b0_hilldini_yield8	  = 11993.6	 +/-  155.25	(limited)
+b0_mean8	  = 5279.87	 +/-  0.0343067	(limited)
+b0_sigmaR8	  = 7.15612	 +/-  0.0253939	(limited)
+bs_extended_cruijff_yield8	  = 692.692	 +/-  39.7726	(limited)
+bs_mean8	  = 5367.5	 +/-  0.476872	(limited)
+bs_sigmaR8	  = 6.9099	 +/-  0.441772	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-541820,EDM=0.00022254,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}8_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}8_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}8_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model8[ bs_extended_cruijff_yield8 * B(s)0{D(s)+,D-}8 ] = 0.000494564
+
+Background pdf: RooAddPdf::background_model8[ b0_hilldini_yield8 * B0{D(s)*+{gamma0,D(s)+},D-}8 + _combinatorial_yield8 * combinatorial_background8 ] = 2.54029e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}8_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.9176e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}8_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000790767
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model8_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996323
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model8_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.106871
+Peak range yields (S | B): 689 | 1722
+Signal significance: 14.032
+
+Applying cut: MLP > 0.225
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}9_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}9_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}9_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -538569.461313541746
+Edm   = 2.73002568402911747e-05
+Nfcn  = 359
+_combinatorial_parameter9	  = -0.00453787	 +/-  0.000406877	(limited)
+_combinatorial_yield9	  = 4018.46	 +/-  179.109	(limited)
+b0_cruijff_yield9	  = 72251.7	 +/-  277.162	(limited)
+b0_hilldini_yield9	  = 11956.6	 +/-  154.522	(limited)
+b0_mean9	  = 5279.86	 +/-  0.0343854	(limited)
+b0_sigmaR9	  = 7.15799	 +/-  0.0254414	(limited)
+bs_extended_cruijff_yield9	  = 680.953	 +/-  39.9785	(limited)
+bs_mean9	  = 5367.55	 +/-  0.477443	(limited)
+bs_sigmaR9	  = 6.87885	 +/-  0.455721	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-538569,EDM=2.6956e-05,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}9_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}9_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}9_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model9[ bs_extended_cruijff_yield9 * B(s)0{D(s)+,D-}9 ] = 0.000492885
+
+Background pdf: RooAddPdf::background_model9[ b0_hilldini_yield9 * B0{D(s)*+{gamma0,D(s)+},D-}9 + _combinatorial_yield9 * combinatorial_background9 ] = 2.5551e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}9_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.8869e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}9_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000777723
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model9_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996317
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model9_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.105179
+Peak range yields (S | B): 677 | 1680
+Signal significance: 13.9447
+
+Applying cut: MLP > 0.25
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}10_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}10_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}10_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -535346.971606294392
+Edm   = 0.000334441240330059231
+Nfcn  = 352
+_combinatorial_parameter10	  = -0.00457865	 +/-  0.00041458	(limited)
+_combinatorial_yield10	  = 3910.6	 +/-  177.879	(limited)
+b0_cruijff_yield10	  = 71923.1	 +/-  276.447	(limited)
+b0_hilldini_yield10	  = 11900.2	 +/-  153.978	(limited)
+b0_mean10	  = 5279.86	 +/-  0.0344472	(limited)
+b0_sigmaR10	  = 7.15642	 +/-  0.0254635	(limited)
+bs_extended_cruijff_yield10	  = 679.547	 +/-  39.6314	(limited)
+bs_mean10	  = 5367.55	 +/-  0.477383	(limited)
+bs_sigmaR10	  = 6.90703	 +/-  0.452085	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-535347,EDM=0.000331969,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}10_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}10_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}10_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model10[ bs_extended_cruijff_yield10 * B(s)0{D(s)+,D-}10 ] = 0.00049382
+
+Background pdf: RooAddPdf::background_model10[ b0_hilldini_yield10 * B0{D(s)*+{gamma0,D(s)+},D-}10 + _combinatorial_yield10 * combinatorial_background10 ] = 2.56944e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}10_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.90416e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}10_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000763694
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model10_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996324
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model10_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.103066
+Peak range yields (S | B): 676 | 1629
+Signal significance: 14.0803
+
+Applying cut: MLP > 0.275
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}11_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}11_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}11_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -532259.352995736292
+Edm   = 1.34253091991408201e-05
+Nfcn  = 275
+_combinatorial_parameter11	  = -0.0045849	 +/-  0.000436725	(limited)
+_combinatorial_yield11	  = 3792.1	 +/-  175.558	(limited)
+b0_cruijff_yield11	  = 71617.2	 +/-  280.093	(limited)
+b0_hilldini_yield11	  = 11846	 +/-  162.072	(limited)
+b0_mean11	  = 5279.86	 +/-  0.0370283	(limited)
+b0_sigmaR11	  = 7.15492	 +/-  0.0255763	(limited)
+bs_extended_cruijff_yield11	  = 684.26	 +/-  39.1647	(limited)
+bs_mean11	  = 5367.54	 +/-  0.478796	(limited)
+bs_sigmaR11	  = 6.95184	 +/-  0.468174	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.060
+
+Fit Results: 
+(status=0,FCNmin=-532259,EDM=2.20559e-05,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}11_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}11_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}11_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model11[ bs_extended_cruijff_yield11 * B(s)0{D(s)+,D-}11 ] = 0.000495517
+
+Background pdf: RooAddPdf::background_model11[ b0_hilldini_yield11 * B0{D(s)*+{gamma0,D(s)+},D-}11 + _combinatorial_yield11 * combinatorial_background11 ] = 2.58598e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}11_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.93538e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}11_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.00074859
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model11_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996335
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model11_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.100995
+Peak range yields (S | B): 681 | 1579
+Signal significance: 14.3249
+
+Applying cut: MLP > 0.3
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}12_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}12_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}12_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -529162.609601258067
+Edm   = 0.000244765466266894593
+Nfcn  = 361
+_combinatorial_parameter12	  = -0.00464463	 +/-  0.00043171	(limited)
+_combinatorial_yield12	  = 3683.78	 +/-  175.208	(limited)
+b0_cruijff_yield12	  = 71295	 +/-  275.079	(limited)
+b0_hilldini_yield12	  = 11805.5	 +/-  152.842	(limited)
+b0_mean12	  = 5279.86	 +/-  0.0345767	(limited)
+b0_sigmaR12	  = 7.15573	 +/-  0.0255263	(limited)
+bs_extended_cruijff_yield12	  = 686.129	 +/-  38.7048	(limited)
+bs_mean12	  = 5367.48	 +/-  0.474062	(limited)
+bs_sigmaR12	  = 6.97479	 +/-  0.435981	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.090
+
+Fit Results: 
+(status=0,FCNmin=-529163,EDM=0.000237735,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}12_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}12_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}12_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model12[ bs_extended_cruijff_yield12 * B(s)0{D(s)+,D-}12 ] = 0.00049712
+
+Background pdf: RooAddPdf::background_model12[ b0_hilldini_yield12 * B0{D(s)*+{gamma0,D(s)+},D-}12 + _combinatorial_yield12 * combinatorial_background12 ] = 2.60188e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}12_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.96461e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}12_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000732742
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model12_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996338
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model12_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0985568
+Peak range yields (S | B): 683 | 1526
+Signal significance: 14.5319
+
+Applying cut: MLP > 0.325
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}13_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}13_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}13_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -525783.222189537017
+Edm   = 0.000104159254637230386
+Nfcn  = 369
+_combinatorial_parameter13	  = -0.00473563	 +/-  0.000439734	(limited)
+_combinatorial_yield13	  = 3590.36	 +/-  174.255	(limited)
+b0_cruijff_yield13	  = 70936.5	 +/-  274.315	(limited)
+b0_hilldini_yield13	  = 11753.2	 +/-  152.581	(limited)
+b0_mean13	  = 5279.86	 +/-  0.0346533	(limited)
+b0_sigmaR13	  = 7.15525	 +/-  0.0255718	(limited)
+bs_extended_cruijff_yield13	  = 676.773	 +/-  38.159	(limited)
+bs_mean13	  = 5367.47	 +/-  0.466972	(limited)
+bs_sigmaR13	  = 6.86771	 +/-  0.430881	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-525783,EDM=0.000104004,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}13_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}13_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}13_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model13[ bs_extended_cruijff_yield13 * B(s)0{D(s)+,D-}13 ] = 0.000493487
+
+Background pdf: RooAddPdf::background_model13[ b0_hilldini_yield13 * B0{D(s)*+{gamma0,D(s)+},D-}13 + _combinatorial_yield13 * combinatorial_background13 ] = 2.61494e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}13_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.89759e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}13_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000718729
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model13_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996311
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model13_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0962268
+Peak range yields (S | B): 673 | 1476
+Signal significance: 14.5177
+
+Applying cut: MLP > 0.35
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}14_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}14_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}14_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -522317.964222516865
+Edm   = 0.000305257004730576087
+Nfcn  = 358
+_combinatorial_parameter14	  = -0.00463954	 +/-  0.000448263	(limited)
+_combinatorial_yield14	  = 3479.65	 +/-  172.567	(limited)
+b0_cruijff_yield14	  = 70558.7	 +/-  273.543	(limited)
+b0_hilldini_yield14	  = 11729.1	 +/-  151.476	(limited)
+b0_mean14	  = 5279.85	 +/-  0.0347309	(limited)
+b0_sigmaR14	  = 7.15387	 +/-  0.0256176	(limited)
+bs_extended_cruijff_yield14	  = 674.866	 +/-  37.9238	(limited)
+bs_mean14	  = 5367.46	 +/-  0.466143	(limited)
+bs_sigmaR14	  = 6.86996	 +/-  0.428921	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-522318,EDM=0.000296029,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}14_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}14_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}14_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model14[ bs_extended_cruijff_yield14 * B(s)0{D(s)+,D-}14 ] = 0.000493686
+
+Background pdf: RooAddPdf::background_model14[ b0_hilldini_yield14 * B0{D(s)*+{gamma0,D(s)+},D-}14 + _combinatorial_yield14 * combinatorial_background14 ] = 2.63273e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}14_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.90121e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}14_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000705059
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model14_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996311
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model14_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0948565
+Peak range yields (S | B): 671 | 1442
+Signal significance: 14.5973
+
+Applying cut: MLP > 0.375
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}15_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}15_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}15_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -518750.925349343161
+Edm   = 0.000367134243551193182
+Nfcn  = 351
+_combinatorial_parameter15	  = -0.00475547	 +/-  0.000457523	(limited)
+_combinatorial_yield15	  = 3384.7	 +/-  171.739	(limited)
+b0_cruijff_yield15	  = 70188.1	 +/-  272.749	(limited)
+b0_hilldini_yield15	  = 11654.6	 +/-  151.229	(limited)
+b0_mean15	  = 5279.85	 +/-  0.0348154	(limited)
+b0_sigmaR15	  = 7.15393	 +/-  0.0256696	(limited)
+bs_extended_cruijff_yield15	  = 669.711	 +/-  37.5064	(limited)
+bs_mean15	  = 5367.43	 +/-  0.465392	(limited)
+bs_sigmaR15	  = 6.86898	 +/-  0.425578	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-518751,EDM=0.000360495,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}15_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}15_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}15_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model15[ bs_extended_cruijff_yield15 * B(s)0{D(s)+,D-}15 ] = 0.000494122
+
+Background pdf: RooAddPdf::background_model15[ b0_hilldini_yield15 * B0{D(s)*+{gamma0,D(s)+},D-}15 + _combinatorial_yield15 * combinatorial_background15 ] = 2.64546e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}15_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.90906e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}15_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000690825
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model15_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996309
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model15_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.092397
+Peak range yields (S | B): 666 | 1389
+Signal significance: 14.6916
+
+Applying cut: MLP > 0.4
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}16_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}16_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}16_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -514941.156581306364
+Edm   = 0.00035210839897473797
+Nfcn  = 355
+_combinatorial_parameter16	  = -0.00484564	 +/-  0.00046748	(limited)
+_combinatorial_yield16	  = 3284.09	 +/-  170.679	(limited)
+b0_cruijff_yield16	  = 69792.2	 +/-  271.899	(limited)
+b0_hilldini_yield16	  = 11582.8	 +/-  150.848	(limited)
+b0_mean16	  = 5279.84	 +/-  0.0349027	(limited)
+b0_sigmaR16	  = 7.15298	 +/-  0.0257125	(limited)
+bs_extended_cruijff_yield16	  = 661.263	 +/-  36.9086	(limited)
+bs_mean16	  = 5367.39	 +/-  0.458	(limited)
+bs_sigmaR16	  = 6.76346	 +/-  0.418233	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.090
+
+Fit Results: 
+(status=0,FCNmin=-514941,EDM=0.00035052,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}16_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}16_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}16_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model16[ bs_extended_cruijff_yield16 * B(s)0{D(s)+,D-}16 ] = 0.000491166
+
+Background pdf: RooAddPdf::background_model16[ b0_hilldini_yield16 * B0{D(s)*+{gamma0,D(s)+},D-}16 + _combinatorial_yield16 * combinatorial_background16 ] = 2.65964e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}16_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.85428e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}16_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000675958
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model16_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996279
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model16_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0899982
+Peak range yields (S | B): 658 | 1337
+Signal significance: 14.7318
+
+Applying cut: MLP > 0.425
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}17_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}17_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}17_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -511304.908758502861
+Edm   = 0.00036685377478793801
+Nfcn  = 358
+_combinatorial_parameter17	  = -0.00482169	 +/-  0.0004776	(limited)
+_combinatorial_yield17	  = 3176.95	 +/-  169.23	(limited)
+b0_cruijff_yield17	  = 69401.5	 +/-  271.077	(limited)
+b0_hilldini_yield17	  = 11529.6	 +/-  149.959	(limited)
+b0_mean17	  = 5279.84	 +/-  0.0349799	(limited)
+b0_sigmaR17	  = 7.15082	 +/-  0.0257591	(limited)
+bs_extended_cruijff_yield17	  = 653.598	 +/-  36.6147	(limited)
+bs_mean17	  = 5367.35	 +/-  0.45789	(limited)
+bs_sigmaR17	  = 6.74475	 +/-  0.420677	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-511305,EDM=0.000364439,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}17_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}17_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}17_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model17[ bs_extended_cruijff_yield17 * B(s)0{D(s)+,D-}17 ] = 0.000491102
+
+Background pdf: RooAddPdf::background_model17[ b0_hilldini_yield17 * B0{D(s)*+{gamma0,D(s)+},D-}17 + _combinatorial_yield17 * combinatorial_background17 ] = 2.67629e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}17_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.85285e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}17_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000661606
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model17_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996271
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model17_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0881927
+Peak range yields (S | B): 650 | 1296
+Signal significance: 14.7347
+
+Applying cut: MLP > 0.45
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}18_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}18_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}18_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -507179.208200845518
+Edm   = 0.000315672823540559338
+Nfcn  = 363
+_combinatorial_parameter18	  = -0.00482698	 +/-  0.000487843	(limited)
+_combinatorial_yield18	  = 3073.76	 +/-  167.713	(limited)
+b0_cruijff_yield18	  = 68970.4	 +/-  270.173	(limited)
+b0_hilldini_yield18	  = 11453.9	 +/-  149.081	(limited)
+b0_mean18	  = 5279.83	 +/-  0.0350736	(limited)
+b0_sigmaR18	  = 7.1495	 +/-  0.025818	(limited)
+bs_extended_cruijff_yield18	  = 641.494	 +/-  36.0569	(limited)
+bs_mean18	  = 5367.36	 +/-  0.457131	(limited)
+bs_sigmaR18	  = 6.69131	 +/-  0.416924	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-507179,EDM=0.000313349,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}18_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}18_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}18_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model18[ bs_extended_cruijff_yield18 * B(s)0{D(s)+,D-}18 ] = 0.000489293
+
+Background pdf: RooAddPdf::background_model18[ b0_hilldini_yield18 * B0{D(s)*+{gamma0,D(s)+},D-}18 + _combinatorial_yield18 * combinatorial_background18 ] = 2.69145e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}18_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.81947e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}18_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000647901
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model18_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996257
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model18_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0863421
+Peak range yields (S | B): 638 | 1254
+Signal significance: 14.6676
+
+Applying cut: MLP > 0.475
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}19_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}19_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}19_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -502403.715695418301
+Edm   = 6.42845240449387874e-05
+Nfcn  = 356
+_combinatorial_parameter19	  = -0.00480474	 +/-  0.000496558	(limited)
+_combinatorial_yield19	  = 2985.23	 +/-  166.382	(limited)
+b0_cruijff_yield19	  = 68449.2	 +/-  269.118	(limited)
+b0_hilldini_yield19	  = 11369	 +/-  148.105	(limited)
+b0_mean19	  = 5279.83	 +/-  0.0352072	(limited)
+b0_sigmaR19	  = 7.15095	 +/-  0.0259126	(limited)
+bs_extended_cruijff_yield19	  = 631.329	 +/-  35.6719	(limited)
+bs_mean19	  = 5367.32	 +/-  0.459011	(limited)
+bs_sigmaR19	  = 6.67483	 +/-  0.418103	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.090
+
+Fit Results: 
+(status=0,FCNmin=-502404,EDM=6.38484e-05,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}19_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}19_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}19_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model19[ bs_extended_cruijff_yield19 * B(s)0{D(s)+,D-}19 ] = 0.000489308
+
+Background pdf: RooAddPdf::background_model19[ b0_hilldini_yield19 * B0{D(s)*+{gamma0,D(s)+},D-}19 + _combinatorial_yield19 * combinatorial_background19 ] = 2.70378e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}19_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.81951e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}19_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000637351
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model19_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.99625
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model19_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0850307
+Peak range yields (S | B): 628 | 1220
+Signal significance: 14.6086
+
+Applying cut: MLP > 0.5
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}20_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}20_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}20_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -498065.873903637228
+Edm   = 0.000136946619595304601
+Nfcn  = 381
+_combinatorial_parameter20	  = -0.00476517	 +/-  0.000511621	(limited)
+_combinatorial_yield20	  = 2855.85	 +/-  164.841	(limited)
+b0_cruijff_yield20	  = 67987	 +/-  268.165	(limited)
+b0_hilldini_yield20	  = 11309.6	 +/-  147.038	(limited)
+b0_mean20	  = 5279.83	 +/-  0.0353272	(limited)
+b0_sigmaR20	  = 7.15337	 +/-  0.0259948	(limited)
+bs_extended_cruijff_yield20	  = 631.584	 +/-  35.5533	(limited)
+bs_mean20	  = 5367.27	 +/-  0.455581	(limited)
+bs_sigmaR20	  = 6.66969	 +/-  0.414262	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-498066,EDM=0.000137464,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}20_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}20_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}20_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model20[ bs_extended_cruijff_yield20 * B(s)0{D(s)+,D-}20 ] = 0.000489749
+
+Background pdf: RooAddPdf::background_model20[ b0_hilldini_yield20 * B0{D(s)*+{gamma0,D(s)+},D-}20 + _combinatorial_yield20 * combinatorial_background20 ] = 2.72551e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}20_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.82738e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}20_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000618726
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model20_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996247
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model20_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0827096
+Peak range yields (S | B): 628 | 1171
+Signal significance: 14.8062
+
+Applying cut: MLP > 0.525
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}21_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}21_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}21_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -493683.845917171566
+Edm   = 0.00044075017830310742
+Nfcn  = 348
+_combinatorial_parameter21	  = -0.00461929	 +/-  0.000524032	(limited)
+_combinatorial_yield21	  = 2739.08	 +/-  162.335	(limited)
+b0_cruijff_yield21	  = 67507.5	 +/-  267.154	(limited)
+b0_hilldini_yield21	  = 11257.7	 +/-  145.523	(limited)
+b0_mean21	  = 5279.83	 +/-  0.0354242	(limited)
+b0_sigmaR21	  = 7.14977	 +/-  0.0260467	(limited)
+bs_extended_cruijff_yield21	  = 619.815	 +/-  34.7233	(limited)
+bs_mean21	  = 5367.24	 +/-  0.449075	(limited)
+bs_sigmaR21	  = 6.54128	 +/-  0.403184	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-493684,EDM=0.000443734,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}21_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}21_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}21_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model21[ bs_extended_cruijff_yield21 * B(s)0{D(s)+,D-}21 ] = 0.000486504
+
+Background pdf: RooAddPdf::background_model21[ b0_hilldini_yield21 * B0{D(s)*+{gamma0,D(s)+},D-}21 + _combinatorial_yield21 * combinatorial_background21 ] = 2.74571e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}21_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.76702e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}21_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000603597
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model21_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996206
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model21_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0812843
+Peak range yields (S | B): 616 | 1137
+Signal significance: 14.7126
+
+Applying cut: MLP > 0.55
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}22_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}22_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}22_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -488650.553375719581
+Edm   = 0.000437288534484668687
+Nfcn  = 351
+_combinatorial_parameter22	  = -0.00466006	 +/-  0.000534601	(limited)
+_combinatorial_yield22	  = 2665.47	 +/-  161.498	(limited)
+b0_cruijff_yield22	  = 66942.5	 +/-  266.016	(limited)
+b0_hilldini_yield22	  = 11166.5	 +/-  144.908	(limited)
+b0_mean22	  = 5279.83	 +/-  0.0355626	(limited)
+b0_sigmaR22	  = 7.14832	 +/-  0.0261501	(limited)
+bs_extended_cruijff_yield22	  = 614.574	 +/-  34.5729	(limited)
+bs_mean22	  = 5367.25	 +/-  0.45111	(limited)
+bs_sigmaR22	  = 6.56127	 +/-  0.404013	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-488651,EDM=0.00043875,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}22_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}22_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}22_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model22[ bs_extended_cruijff_yield22 * B(s)0{D(s)+,D-}22 ] = 0.000486965
+
+Background pdf: RooAddPdf::background_model22[ b0_hilldini_yield22 * B0{D(s)*+{gamma0,D(s)+},D-}22 + _combinatorial_yield22 * combinatorial_background22 ] = 2.75592e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}22_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.77562e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}22_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000593569
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model22_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996213
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model22_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.079768
+Peak range yields (S | B): 611 | 1103
+Signal significance: 14.7583
+
+Applying cut: MLP > 0.575
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}23_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}23_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}23_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -483044.516976866056
+Edm   = 0.000484025131698413637
+Nfcn  = 357
+_combinatorial_parameter23	  = -0.00460902	 +/-  0.000547106	(limited)
+_combinatorial_yield23	  = 2567.15	 +/-  159.304	(limited)
+b0_cruijff_yield23	  = 66300.3	 +/-  264.661	(limited)
+b0_hilldini_yield23	  = 11086.9	 +/-  143.705	(limited)
+b0_mean23	  = 5279.83	 +/-  0.0357147	(limited)
+b0_sigmaR23	  = 7.14618	 +/-  0.0262344	(limited)
+bs_extended_cruijff_yield23	  = 609.066	 +/-  33.9519	(limited)
+bs_mean23	  = 5367.24	 +/-  0.442284	(limited)
+bs_sigmaR23	  = 6.45224	 +/-  0.39394	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.090
+
+Fit Results: 
+(status=0,FCNmin=-483045,EDM=0.000486676,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}23_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}23_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}23_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model23[ bs_extended_cruijff_yield23 * B(s)0{D(s)+,D-}23 ] = 0.000484141
+
+Background pdf: RooAddPdf::background_model23[ b0_hilldini_yield23 * B0{D(s)*+{gamma0,D(s)+},D-}23 + _combinatorial_yield23 * combinatorial_background23 ] = 2.77193e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}23_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.72312e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}23_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000580142
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model23_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996178
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model23_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0781651
+Peak range yields (S | B): 606 | 1067
+Signal significance: 14.8158
+
+Applying cut: MLP > 0.6
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}24_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}24_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}24_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -477222.519543782226
+Edm   = 0.000617842528702794934
+Nfcn  = 354
+_combinatorial_parameter24	  = -0.00460871	 +/-  0.000562178	(limited)
+_combinatorial_yield24	  = 2465.72	 +/-  157.764	(limited)
+b0_cruijff_yield24	  = 65626.3	 +/-  263.247	(limited)
+b0_hilldini_yield24	  = 11006.1	 +/-  142.691	(limited)
+b0_mean24	  = 5279.82	 +/-  0.0358646	(limited)
+b0_sigmaR24	  = 7.14177	 +/-  0.0263217	(limited)
+bs_extended_cruijff_yield24	  = 603.728	 +/-  33.9713	(limited)
+bs_mean24	  = 5367.23	 +/-  0.447496	(limited)
+bs_sigmaR24	  = 6.51689	 +/-  0.404963	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-477223,EDM=0.000620899,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}24_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}24_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}24_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model24[ bs_extended_cruijff_yield24 * B(s)0{D(s)+,D-}24 ] = 0.00048596
+
+Background pdf: RooAddPdf::background_model24[ b0_hilldini_yield24 * B0{D(s)*+{gamma0,D(s)+},D-}24 + _combinatorial_yield24 * combinatorial_background24 ] = 2.78895e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}24_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.75686e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}24_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000564786
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model24_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996198
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model24_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0760964
+Peak range yields (S | B): 600 | 1025
+Signal significance: 14.8842
+
+Applying cut: MLP > 0.625
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}25_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}25_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}25_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -471203.385295916465
+Edm   = 4.9233894504934385e-05
+Nfcn  = 385
+_combinatorial_parameter25	  = -0.00481457	 +/-  0.000574197	(limited)
+_combinatorial_yield25	  = 2400.83	 +/-  157.277	(limited)
+b0_cruijff_yield25	  = 64944.3	 +/-  261.818	(limited)
+b0_hilldini_yield25	  = 10869.7	 +/-  142.568	(limited)
+b0_mean25	  = 5279.82	 +/-  0.0360501	(limited)
+b0_sigmaR25	  = 7.14196	 +/-  0.0264485	(limited)
+bs_extended_cruijff_yield25	  = 594.279	 +/-  33.3874	(limited)
+bs_mean25	  = 5367.2	 +/-  0.443172	(limited)
+bs_sigmaR25	  = 6.43792	 +/-  0.398658	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-471203,EDM=4.95325e-05,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}25_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}25_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}25_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model25[ bs_extended_cruijff_yield25 * B(s)0{D(s)+,D-}25 ] = 0.000484317
+
+Background pdf: RooAddPdf::background_model25[ b0_hilldini_yield25 * B0{D(s)*+{gamma0,D(s)+},D-}25 + _combinatorial_yield25 * combinatorial_background25 ] = 2.79614e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}25_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.72608e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}25_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000554359
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model25_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996172
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model25_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0739173
+Peak range yields (S | B): 591 | 980
+Signal significance: 14.9107
+
+Applying cut: MLP > 0.65
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}26_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}26_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}26_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -463661.899234809389
+Edm   = 0.000225779790894110194
+Nfcn  = 358
+_combinatorial_parameter26	  = -0.00496495	 +/-  0.000590168	(limited)
+_combinatorial_yield26	  = 2314.46	 +/-  156.393	(limited)
+b0_cruijff_yield26	  = 64073.8	 +/-  260.013	(limited)
+b0_hilldini_yield26	  = 10737.4	 +/-  142.158	(limited)
+b0_mean26	  = 5279.82	 +/-  0.0363106	(limited)
+b0_sigmaR26	  = 7.14654	 +/-  0.0266389	(limited)
+bs_extended_cruijff_yield26	  = 583.232	 +/-  32.7427	(limited)
+bs_mean26	  = 5367.17	 +/-  0.442601	(limited)
+bs_sigmaR26	  = 6.39818	 +/-  0.395803	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-463662,EDM=0.000221821,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}26_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}26_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}26_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model26[ bs_extended_cruijff_yield26 * B(s)0{D(s)+,D-}26 ] = 0.00048362
+
+Background pdf: RooAddPdf::background_model26[ b0_hilldini_yield26 * B0{D(s)*+{gamma0,D(s)+},D-}26 + _combinatorial_yield26 * combinatorial_background26 ] = 2.80837e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}26_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.71292e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}26_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000540507
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model26_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996157
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model26_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0715283
+Peak range yields (S | B): 580 | 933
+Signal significance: 14.9111
+
+Applying cut: MLP > 0.675
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}27_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}27_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}27_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -455803.852095318842
+Edm   = 4.39586170400134733e-05
+Nfcn  = 359
+_combinatorial_parameter27	  = -0.00498434	 +/-  0.000607232	(limited)
+_combinatorial_yield27	  = 2225.28	 +/-  154.987	(limited)
+b0_cruijff_yield27	  = 63146.4	 +/-  258.078	(limited)
+b0_hilldini_yield27	  = 10612.4	 +/-  141.229	(limited)
+b0_mean27	  = 5279.81	 +/-  0.0365535	(limited)
+b0_sigmaR27	  = 7.14314	 +/-  0.026783	(limited)
+bs_extended_cruijff_yield27	  = 577.237	 +/-  32.485	(limited)
+bs_mean27	  = 5367.15	 +/-  0.445229	(limited)
+bs_sigmaR27	  = 6.42811	 +/-  0.396248	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-455804,EDM=4.37356e-05,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}27_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}27_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}27_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model27[ bs_extended_cruijff_yield27 * B(s)0{D(s)+,D-}27 ] = 0.000484562
+
+Background pdf: RooAddPdf::background_model27[ b0_hilldini_yield27 * B0{D(s)*+{gamma0,D(s)+},D-}27 + _combinatorial_yield27 * combinatorial_background27 ] = 2.82199e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}27_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.73034e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}27_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000527998
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model27_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996166
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model27_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0698046
+Peak range yields (S | B): 574 | 896
+Signal significance: 14.9711
+
+Applying cut: MLP > 0.7
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}28_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}28_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}28_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -447145.485281448986
+Edm   = 0.000148293135007639181
+Nfcn  = 356
+_combinatorial_parameter28	  = -0.00529864	 +/-  0.000625018	(limited)
+_combinatorial_yield28	  = 2156.34	 +/-  154.656	(limited)
+b0_cruijff_yield28	  = 62136.5	 +/-  255.911	(limited)
+b0_hilldini_yield28	  = 10417.3	 +/-  141.313	(limited)
+b0_mean28	  = 5279.81	 +/-  0.0368156	(limited)
+b0_sigmaR28	  = 7.13723	 +/-  0.0269368	(limited)
+bs_extended_cruijff_yield28	  = 571.913	 +/-  32.0803	(limited)
+bs_mean28	  = 5367.04	 +/-  0.453646	(limited)
+bs_sigmaR28	  = 6.54929	 +/-  0.399939	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.090
+
+Fit Results: 
+(status=0,FCNmin=-447145,EDM=0.00014519,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}28_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}28_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}28_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model28[ bs_extended_cruijff_yield28 * B(s)0{D(s)+,D-}28 ] = 0.000489001
+
+Background pdf: RooAddPdf::background_model28[ b0_hilldini_yield28 * B0{D(s)*+{gamma0,D(s)+},D-}28 + _combinatorial_yield28 * combinatorial_background28 ] = 2.82827e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}28_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.81212e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}28_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000516344
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model28_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.9962
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model28_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0672093
+Peak range yields (S | B): 568 | 845
+Signal significance: 15.1104
+
+Applying cut: MLP > 0.725
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}29_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}29_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}29_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -437520.274887060456
+Edm   = 0.000192982121376646191
+Nfcn  = 358
+_combinatorial_parameter29	  = -0.00529842	 +/-  0.000645993	(limited)
+_combinatorial_yield29	  = 2053.37	 +/-  152.517	(limited)
+b0_cruijff_yield29	  = 61014.3	 +/-  253.543	(limited)
+b0_hilldini_yield29	  = 10238.6	 +/-  139.786	(limited)
+b0_mean29	  = 5279.8	 +/-  0.0371272	(limited)
+b0_sigmaR29	  = 7.13377	 +/-  0.0271533	(limited)
+bs_extended_cruijff_yield29	  = 558.796	 +/-  31.5285	(limited)
+bs_mean29	  = 5367.14	 +/-  0.456873	(limited)
+bs_sigmaR29	  = 6.55135	 +/-  0.400015	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-437520,EDM=0.000183687,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}29_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}29_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}29_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model29[ bs_extended_cruijff_yield29 * B(s)0{D(s)+,D-}29 ] = 0.000487892
+
+Background pdf: RooAddPdf::background_model29[ b0_hilldini_yield29 * B0{D(s)*+{gamma0,D(s)+},D-}29 + _combinatorial_yield29 * combinatorial_background29 ] = 2.84345e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}29_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.79217e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}29_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000502982
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model29_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996205
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model29_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0654698
+Peak range yields (S | B): 555 | 804
+Signal significance: 15.0551
+
+Applying cut: MLP > 0.75
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}30_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}30_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}30_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -426789.333199276705
+Edm   = 0.000272161528793887569
+Nfcn  = 359
+_combinatorial_parameter30	  = -0.00532094	 +/-  0.000678214	(limited)
+_combinatorial_yield30	  = 1914.97	 +/-  150.328	(limited)
+b0_cruijff_yield30	  = 59763.7	 +/-  250.89	(limited)
+b0_hilldini_yield30	  = 10058.8	 +/-  138.142	(limited)
+b0_mean30	  = 5279.79	 +/-  0.0375029	(limited)
+b0_sigmaR30	  = 7.13378	 +/-  0.0274204	(limited)
+bs_extended_cruijff_yield30	  = 549.621	 +/-  31.2116	(limited)
+bs_mean30	  = 5366.97	 +/-  0.468735	(limited)
+bs_sigmaR30	  = 6.69234	 +/-  0.406404	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-426789,EDM=0.000273501,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}30_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}30_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}30_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model30[ bs_extended_cruijff_yield30 * B(s)0{D(s)+,D-}30 ] = 0.000494012
+
+Background pdf: RooAddPdf::background_model30[ b0_hilldini_yield30 * B0{D(s)*+{gamma0,D(s)+},D-}30 + _combinatorial_yield30 * combinatorial_background30 ] = 2.86776e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}30_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.90453e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}30_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000481168
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model30_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.99624
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model30_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0625599
+Peak range yields (S | B): 546 | 748
+Signal significance: 15.1784
+
+Applying cut: MLP > 0.775
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}31_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}31_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}31_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -414091.849486844265
+Edm   = 0.000515819990955779066
+Nfcn  = 353
+_combinatorial_parameter31	  = -0.0051873	 +/-  0.000721491	(limited)
+_combinatorial_yield31	  = 1744.93	 +/-  147.181	(limited)
+b0_cruijff_yield31	  = 58270.8	 +/-  247.702	(limited)
+b0_hilldini_yield31	  = 9863.78	 +/-  135.725	(limited)
+b0_mean31	  = 5279.77	 +/-  0.0379797	(limited)
+b0_sigmaR31	  = 7.13674	 +/-  0.0277597	(limited)
+bs_extended_cruijff_yield31	  = 537.876	 +/-  30.5744	(limited)
+bs_mean31	  = 5366.91	 +/-  0.477591	(limited)
+bs_sigmaR31	  = 6.76725	 +/-  0.405203	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-414092,EDM=0.000516096,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}31_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}31_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}31_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model31[ bs_extended_cruijff_yield31 * B(s)0{D(s)+,D-}31 ] = 0.000497108
+
+Background pdf: RooAddPdf::background_model31[ b0_hilldini_yield31 * B0{D(s)*+{gamma0,D(s)+},D-}31 + _combinatorial_yield31 * combinatorial_background31 ] = 2.90059e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}31_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.96142e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}31_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000454574
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model31_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996259
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model31_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0594904
+Peak range yields (S | B): 534 | 690
+Signal significance: 15.2634
+
+Applying cut: MLP > 0.8
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}32_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}32_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}32_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -399566.82370768307
+Edm   = 0.000184785818531436072
+Nfcn  = 361
+_combinatorial_parameter32	  = -0.00522141	 +/-  0.000752177	(limited)
+_combinatorial_yield32	  = 1640.46	 +/-  144.457	(limited)
+b0_cruijff_yield32	  = 56522.1	 +/-  243.892	(limited)
+b0_hilldini_yield32	  = 9582.26	 +/-  133.763	(limited)
+b0_mean32	  = 5279.76	 +/-  0.0384868	(limited)
+b0_sigmaR32	  = 7.12483	 +/-  0.0280875	(limited)
+bs_extended_cruijff_yield32	  = 520.495	 +/-  29.7438	(limited)
+bs_mean32	  = 5367	 +/-  0.476101	(limited)
+bs_sigmaR32	  = 6.68675	 +/-  0.398381	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.090
+
+Fit Results: 
+(status=0,FCNmin=-399567,EDM=0.000182275,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}32_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}32_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}32_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model32[ bs_extended_cruijff_yield32 * B(s)0{D(s)+,D-}32 ] = 0.00049345
+
+Background pdf: RooAddPdf::background_model32[ b0_hilldini_yield32 * B0{D(s)*+{gamma0,D(s)+},D-}32 + _combinatorial_yield32 * combinatorial_background32 ] = 2.91472e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}32_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.89432e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}32_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000441517
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model32_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.99624
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model32_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0576835
+Peak range yields (S | B): 518 | 647
+Signal significance: 15.1763
+
+Applying cut: MLP > 0.825
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}33_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}33_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}33_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -382434.425485001411
+Edm   = 8.6942245059124613e-05
+Nfcn  = 405
+_combinatorial_parameter33	  = -0.0055327	 +/-  0.000802096	(limited)
+_combinatorial_yield33	  = 1514.71	 +/-  142.393	(limited)
+b0_cruijff_yield33	  = 54446.1	 +/-  239.28	(limited)
+b0_hilldini_yield33	  = 9281.68	 +/-  132.681	(limited)
+b0_mean33	  = 5279.76	 +/-  0.0392115	(limited)
+b0_sigmaR33	  = 7.12571	 +/-  0.0285668	(limited)
+bs_extended_cruijff_yield33	  = 491.899	 +/-  28.4873	(limited)
+bs_mean33	  = 5367.1	 +/-  0.479033	(limited)
+bs_sigmaR33	  = 6.60849	 +/-  0.396238	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.090
+
+Fit Results: 
+(status=0,FCNmin=-382434,EDM=7.9604e-05,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}33_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}33_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}33_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model33[ bs_extended_cruijff_yield33 * B(s)0{D(s)+,D-}33 ] = 0.000489947
+
+Background pdf: RooAddPdf::background_model33[ b0_hilldini_yield33 * B0{D(s)*+{gamma0,D(s)+},D-}33 + _combinatorial_yield33 * combinatorial_background33 ] = 2.93478e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}33_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.83005e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}33_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000418743
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model33_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996221
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model33_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0538798
+Peak range yields (S | B): 489 | 581
+Signal significance: 14.9492
+
+Applying cut: MLP > 0.85
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}34_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}34_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}34_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -361614.616539994138
+Edm   = 2.84114244634610662e-05
+Nfcn  = 405
+_combinatorial_parameter34	  = -0.00538079	 +/-  0.000873338	(limited)
+_combinatorial_yield34	  = 1333.14	 +/-  137.77	(limited)
+b0_cruijff_yield34	  = 51913.8	 +/-  233.62	(limited)
+b0_hilldini_yield34	  = 8941.3	 +/-  129.046	(limited)
+b0_mean34	  = 5279.74	 +/-  0.0401793	(limited)
+b0_sigmaR34	  = 7.13364	 +/-  0.029249	(limited)
+bs_extended_cruijff_yield34	  = 466.704	 +/-  27.514	(limited)
+bs_mean34	  = 5366.78	 +/-  0.484182	(limited)
+bs_sigmaR34	  = 6.55727	 +/-  0.399908	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.090
+
+Fit Results: 
+(status=0,FCNmin=-361615,EDM=2.72008e-05,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}34_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}34_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}34_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model34[ bs_extended_cruijff_yield34 * B(s)0{D(s)+,D-}34 ] = 0.000492318
+
+Background pdf: RooAddPdf::background_model34[ b0_hilldini_yield34 * B0{D(s)*+{gamma0,D(s)+},D-}34 + _combinatorial_yield34 * combinatorial_background34 ] = 2.97077e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}34_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.87201e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}34_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000389643
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model34_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996192
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model34_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0505057
+Peak range yields (S | B): 464 | 518
+Signal significance: 14.8068
+
+Applying cut: MLP > 0.875
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}35_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}35_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}35_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -335263.346520541003
+Edm   = 8.67586479660310695e-06
+Nfcn  = 390
+_combinatorial_parameter35	  = -0.00531733	 +/-  0.00092398	(limited)
+_combinatorial_yield35	  = 1207.91	 +/-  132.468	(limited)
+b0_cruijff_yield35	  = 48661.8	 +/-  226.163	(limited)
+b0_hilldini_yield35	  = 8424.51	 +/-  124.592	(limited)
+b0_mean35	  = 5279.72	 +/-  0.0414511	(limited)
+b0_sigmaR35	  = 7.12631	 +/-  0.0301777	(limited)
+bs_extended_cruijff_yield35	  = 437.685	 +/-  26.3876	(limited)
+bs_mean35	  = 5366.9	 +/-  0.489723	(limited)
+bs_sigmaR35	  = 6.46086	 +/-  0.398091	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.080
+
+Fit Results: 
+(status=0,FCNmin=-335263,EDM=8.65305e-06,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}35_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}35_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}35_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model35[ bs_extended_cruijff_yield35 * B(s)0{D(s)+,D-}35 ] = 0.000488196
+
+Background pdf: RooAddPdf::background_model35[ b0_hilldini_yield35 * B0{D(s)*+{gamma0,D(s)+},D-}35 + _combinatorial_yield35 * combinatorial_background35 ] = 2.98563e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}35_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.7963e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}35_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000377521
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model35_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996167
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model35_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0490857
+Peak range yields (S | B): 435 | 472
+Signal significance: 14.4439
+
+Applying cut: MLP > 0.9
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}36_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}36_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}36_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -302912.465206162247
+Edm   = 2.25210217324419162e-05
+Nfcn  = 393
+_combinatorial_parameter36	  = -0.00495697	 +/-  0.00106507	(limited)
+_combinatorial_yield36	  = 973.573	 +/-  124.62	(limited)
+b0_cruijff_yield36	  = 44660	 +/-  216.701	(limited)
+b0_hilldini_yield36	  = 7815.8	 +/-  117.869	(limited)
+b0_mean36	  = 5279.69	 +/-  0.0432344	(limited)
+b0_sigmaR36	  = 7.12465	 +/-  0.03151	(limited)
+bs_extended_cruijff_yield36	  = 391.697	 +/-  24.7201	(limited)
+bs_mean36	  = 5367.07	 +/-  0.510632	(limited)
+bs_sigmaR36	  = 6.42359	 +/-  0.410621	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.090
+
+Fit Results: 
+(status=0,FCNmin=-302912,EDM=2.26318e-05,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}36_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}36_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}36_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model36[ bs_extended_cruijff_yield36 * B(s)0{D(s)+,D-}36 ] = 0.000485346
+
+Background pdf: RooAddPdf::background_model36[ b0_hilldini_yield36 * B0{D(s)*+{gamma0,D(s)+},D-}36 + _combinatorial_yield36 * combinatorial_background36 ] = 3.03559e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}36_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.7444e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}36_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000338045
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model36_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996162
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model36_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0447404
+Peak range yields (S | B): 389 | 393
+Signal significance: 13.9106
+
+Applying cut: MLP > 0.925
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}37_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}37_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}37_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -259052.196024233534
+Edm   = 9.7193920556269182e-05
+Nfcn  = 411
+_combinatorial_parameter37	  = -0.00610633	 +/-  0.00140221	(limited)
+_combinatorial_yield37	  = 702.52	 +/-  121.484	(limited)
+b0_cruijff_yield37	  = 39170.3	 +/-  202.862	(limited)
+b0_hilldini_yield37	  = 6870.91	 +/-  114.856	(limited)
+b0_mean37	  = 5279.66	 +/-  0.0462014	(limited)
+b0_sigmaR37	  = 7.13431	 +/-  0.0336784	(limited)
+bs_extended_cruijff_yield37	  = 352.508	 +/-  22.5816	(limited)
+bs_mean37	  = 5367.21	 +/-  0.527509	(limited)
+bs_sigmaR37	  = 6.50194	 +/-  0.407387	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.090
+
+Fit Results: 
+(status=0,FCNmin=-259052,EDM=8.55225e-05,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}37_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}37_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}37_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model37[ bs_extended_cruijff_yield37 * B(s)0{D(s)+,D-}37 ] = 0.000485789
+
+Background pdf: RooAddPdf::background_model37[ b0_hilldini_yield37 * B0{D(s)*+{gamma0,D(s)+},D-}37 + _combinatorial_yield37 * combinatorial_background37 ] = 3.09705e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}37_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.75355e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}37_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000270642
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model37_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996193
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model37_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0338711
+Peak range yields (S | B): 350 | 256
+Signal significance: 14.2178
+
+Applying cut: MLP > 0.95
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}38_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}38_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}38_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -198362.317030557751
+Edm   = 0.000134899298499352633
+Nfcn  = 409
+_combinatorial_parameter38	  = -0.0057073	 +/-  0.00205615	(limited)
+_combinatorial_yield38	  = 413.949	 +/-  108.351	(limited)
+b0_cruijff_yield38	  = 31288.3	 +/-  181.435	(limited)
+b0_hilldini_yield38	  = 5598.92	 +/-  102.433	(limited)
+b0_mean38	  = 5279.66	 +/-  0.0517528	(limited)
+b0_sigmaR38	  = 7.15009	 +/-  0.0376791	(limited)
+bs_extended_cruijff_yield38	  = 258.73	 +/-  19.0867	(limited)
+bs_mean38	  = 5367.33	 +/-  0.574885	(limited)
+bs_sigmaR38	  = 6.16899	 +/-  0.453612	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.090
+
+Fit Results: 
+(status=0,FCNmin=-198362,EDM=0.000103108,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}38_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}38_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}38_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model38[ bs_extended_cruijff_yield38 * B(s)0{D(s)+,D-}38 ] = 0.000477002
+
+Background pdf: RooAddPdf::background_model38[ b0_hilldini_yield38 * B0{D(s)*+{gamma0,D(s)+},D-}38 + _combinatorial_yield38 * combinatorial_background38 ] = 3.1787e-07
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}38_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.59021e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}38_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.000204479
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model38_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.996084
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model38_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0260739
+Peak range yields (S | B): 256 | 156
+Signal significance: 12.6122
+
+Applying cut: MLP > 0.975
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}39_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}39_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}39_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -110474.096847029272
+Edm   = 0.00282282750201013656
+Nfcn  = 585
+_combinatorial_parameter39	  = -0.000865358	 +/-  0.0144413	(limited)
+_combinatorial_yield39	  = 97.1538	 +/-  144.251	(limited)
+b0_cruijff_yield39	  = 19198.3	 +/-  152.557	(limited)
+b0_hilldini_yield39	  = 3580.43	 +/-  94.9106	(limited)
+b0_mean39	  = 5279.63	 +/-  0.0661501	(limited)
+b0_sigmaR39	  = 7.16607	 +/-  0.0553009	(limited)
+bs_extended_cruijff_yield39	  = 141.247	 +/-  15.8322	(limited)
+bs_mean39	  = 5366.56	 +/-  0.750732	(limited)
+bs_sigmaR39	  = 6.00755	 +/-  0.644239	(limited)
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.110
+
+Fit Results: 
+(status=0,FCNmin=-110474,EDM=0.00063025,covQual=3)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}39_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}39_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}39_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Signal pdf: RooAddPdf::signal_model39[ bs_extended_cruijff_yield39 * B(s)0{D(s)+,D-}39 ] = 0.000482138
+
+Background pdf: RooAddPdf::background_model39[ b0_hilldini_yield39 * B0{D(s)*+{gamma0,D(s)+},D-}39 + _combinatorial_yield39 * combinatorial_background39 ] = 0.000269517
+
+Peak range: 5275 < m(Bs) < 5450 MeV
+Signal normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B(s)0{D(s)+,D-}39_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.68009e-05
+Background normalized over observable range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)*+{gamma0,D(s)+},D-}39_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+8.8656e-05
+[#1] INFO:Eval -- RooRealVar::setRange(m) new range named 'peak_range' created with bounds [5275,5450]
+Signal integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(signal_model39_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.995988
+Background integral in peak range: [#1] INFO:NumericIntegration -- RooRealIntegral::init(background_model39_Int[m|peak_range]_Norm[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+0.0146503
+Peak range yields (S | B): 140 | 53
+Signal significance: 10.0774
+
+
+Printing results for RD: 
+
+
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 674
+Post Cut Background Yield: 20370
+Post Cut Total Yield: 21044
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 1 | 1
+Signal Significance: 10.11
+Signal Yield Over Error: 14.3584
+Chi-Squared/ndf: 1.09034
+Fit Result: (status=0,FCNmin=-579805,EDM=5.22974e-05,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.025
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 709
+Post Cut Background Yield: 18161
+Post Cut Total Yield: 18870
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 1.05193 | 0.891556
+Signal Significance: 12.348
+Signal Yield Over Error: 16.2569
+Chi-Squared/ndf: 1.07575
+Fit Result: (status=0,FCNmin=-567266,EDM=0.000132005,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.05
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 683
+Post Cut Background Yield: 17630
+Post Cut Total Yield: 18313
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 1.01335 | 0.865488
+Signal Significance: 12.3841
+Signal Yield Over Error: 16.092
+Chi-Squared/ndf: 1.09011
+Fit Result: (status=0,FCNmin=-562036,EDM=0.000175812,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.075
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 699
+Post Cut Background Yield: 17222
+Post Cut Total Yield: 17921
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 1.03709 | 0.845459
+Signal Significance: 13.0304
+Signal Yield Over Error: 16.3812
+Chi-Squared/ndf: 1.06719
+Fit Result: (status=0,FCNmin=-558025,EDM=7.06711e-05,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.1
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 688
+Post Cut Background Yield: 16970
+Post Cut Total Yield: 17658
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 1.02077 | 0.833088
+Signal Significance: 13.0886
+Signal Yield Over Error: 16.5245
+Chi-Squared/ndf: 1.07284
+Fit Result: (status=0,FCNmin=-554364,EDM=0.000130428,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.125
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 688
+Post Cut Background Yield: 16702
+Post Cut Total Yield: 17390
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 1.02077 | 0.819931
+Signal Significance: 13.3368
+Signal Yield Over Error: 16.8264
+Chi-Squared/ndf: 1.06693
+Fit Result: (status=0,FCNmin=-550900,EDM=2.23647e-05,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.15
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 691
+Post Cut Background Yield: 16488
+Post Cut Total Yield: 17179
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 1.02522 | 0.809426
+Signal Significance: 13.5978
+Signal Yield Over Error: 16.9722
+Chi-Squared/ndf: 1.06846
+Fit Result: (status=0,FCNmin=-547731,EDM=0.00108688,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.175
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 690
+Post Cut Background Yield: 16316
+Post Cut Total Yield: 17006
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 1.02374 | 0.800982
+Signal Significance: 13.7786
+Signal Yield Over Error: 17.1164
+Chi-Squared/ndf: 1.08294
+Fit Result: (status=0,FCNmin=-544983,EDM=0.00018901,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.2
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 692
+Post Cut Background Yield: 16117
+Post Cut Total Yield: 16809
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 1.02671 | 0.791213
+Signal Significance: 14.032
+Signal Yield Over Error: 17.2761
+Chi-Squared/ndf: 1.05833
+Fit Result: (status=0,FCNmin=-541820,EDM=0.00022254,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.225
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 680
+Post Cut Background Yield: 15974
+Post Cut Total Yield: 16654
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 1.0089 | 0.784192
+Signal Significance: 13.9447
+Signal Yield Over Error: 17.0803
+Chi-Squared/ndf: 1.04776
+Fit Result: (status=0,FCNmin=-538569,EDM=2.6956e-05,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.25
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 679
+Post Cut Background Yield: 15810
+Post Cut Total Yield: 16489
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 1.00742 | 0.776141
+Signal Significance: 14.0803
+Signal Yield Over Error: 17.2021
+Chi-Squared/ndf: 1.05188
+Fit Result: (status=0,FCNmin=-535347,EDM=0.000331969,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.275
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 684
+Post Cut Background Yield: 15637
+Post Cut Total Yield: 16321
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 1.01484 | 0.767649
+Signal Significance: 14.3249
+Signal Yield Over Error: 17.5386
+Chi-Squared/ndf: 1.02764
+Fit Result: (status=0,FCNmin=-532259,EDM=2.20559e-05,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.3
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 686
+Post Cut Background Yield: 15488
+Post Cut Total Yield: 16174
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 1.0178 | 0.760334
+Signal Significance: 14.5319
+Signal Yield Over Error: 17.6004
+Chi-Squared/ndf: 1.03103
+Fit Result: (status=0,FCNmin=-529163,EDM=0.000237735,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.325
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 676
+Post Cut Background Yield: 15343
+Post Cut Total Yield: 16019
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 1.00297 | 0.753216
+Signal Significance: 14.5177
+Signal Yield Over Error: 17.6011
+Chi-Squared/ndf: 1.00788
+Fit Result: (status=0,FCNmin=-525783,EDM=0.000104004,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.35
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 674
+Post Cut Background Yield: 15208
+Post Cut Total Yield: 15882
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 1 | 0.746588
+Signal Significance: 14.5973
+Signal Yield Over Error: 17.6624
+Chi-Squared/ndf: 0.971669
+Fit Result: (status=0,FCNmin=-522318,EDM=0.000296029,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.375
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 669
+Post Cut Background Yield: 15038
+Post Cut Total Yield: 15707
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.992582 | 0.738243
+Signal Significance: 14.6916
+Signal Yield Over Error: 17.7285
+Chi-Squared/ndf: 0.951139
+Fit Result: (status=0,FCNmin=-518751,EDM=0.000360495,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.4
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 661
+Post Cut Background Yield: 14866
+Post Cut Total Yield: 15527
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.980712 | 0.729799
+Signal Significance: 14.7318
+Signal Yield Over Error: 17.8092
+Chi-Squared/ndf: 0.951453
+Fit Result: (status=0,FCNmin=-514941,EDM=0.00035052,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.425
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 653
+Post Cut Background Yield: 14705
+Post Cut Total Yield: 15358
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.968843 | 0.721895
+Signal Significance: 14.7347
+Signal Yield Over Error: 17.738
+Chi-Squared/ndf: 0.982422
+Fit Result: (status=0,FCNmin=-511305,EDM=0.000364439,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.45
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 641
+Post Cut Background Yield: 14526
+Post Cut Total Yield: 15167
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.951039 | 0.713108
+Signal Significance: 14.6676
+Signal Yield Over Error: 17.6859
+Chi-Squared/ndf: 0.966867
+Fit Result: (status=0,FCNmin=-507179,EDM=0.000313349,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.475
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 631
+Post Cut Background Yield: 14353
+Post Cut Total Yield: 14984
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.936202 | 0.704615
+Signal Significance: 14.6086
+Signal Yield Over Error: 17.5973
+Chi-Squared/ndf: 0.970492
+Fit Result: (status=0,FCNmin=-502404,EDM=6.38484e-05,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.5
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 631
+Post Cut Background Yield: 14164
+Post Cut Total Yield: 14795
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.936202 | 0.695336
+Signal Significance: 14.8062
+Signal Yield Over Error: 17.771
+Chi-Squared/ndf: 0.966783
+Fit Result: (status=0,FCNmin=-498066,EDM=0.000137464,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.525
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 619
+Post Cut Background Yield: 13996
+Post Cut Total Yield: 14615
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.918398 | 0.687089
+Signal Significance: 14.7126
+Signal Yield Over Error: 17.7495
+Chi-Squared/ndf: 0.952487
+Fit Result: (status=0,FCNmin=-493684,EDM=0.000443734,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.55
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 614
+Post Cut Background Yield: 13831
+Post Cut Total Yield: 14445
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.910979 | 0.678989
+Signal Significance: 14.7583
+Signal Yield Over Error: 17.7642
+Chi-Squared/ndf: 0.942915
+Fit Result: (status=0,FCNmin=-488651,EDM=0.00043875,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.575
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 609
+Post Cut Background Yield: 13653
+Post Cut Total Yield: 14262
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.903561 | 0.67025
+Signal Significance: 14.8158
+Signal Yield Over Error: 17.8709
+Chi-Squared/ndf: 0.954709
+Fit Result: (status=0,FCNmin=-483045,EDM=0.000486676,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.6
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 603
+Post Cut Background Yield: 13471
+Post Cut Total Yield: 14074
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.894659 | 0.661316
+Signal Significance: 14.8842
+Signal Yield Over Error: 17.758
+Chi-Squared/ndf: 0.994009
+Fit Result: (status=0,FCNmin=-477223,EDM=0.000620899,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.625
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 594
+Post Cut Background Yield: 13269
+Post Cut Total Yield: 13863
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.881306 | 0.651399
+Signal Significance: 14.9107
+Signal Yield Over Error: 17.7898
+Chi-Squared/ndf: 0.95974
+Fit Result: (status=0,FCNmin=-471203,EDM=4.95325e-05,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.65
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 583
+Post Cut Background Yield: 13051
+Post Cut Total Yield: 13634
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.864985 | 0.640697
+Signal Significance: 14.9111
+Signal Yield Over Error: 17.7434
+Chi-Squared/ndf: 0.928125
+Fit Result: (status=0,FCNmin=-463662,EDM=0.000221821,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.675
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 577
+Post Cut Background Yield: 12837
+Post Cut Total Yield: 13414
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.856083 | 0.630191
+Signal Significance: 14.9711
+Signal Yield Over Error: 17.7575
+Chi-Squared/ndf: 0.948151
+Fit Result: (status=0,FCNmin=-455804,EDM=4.37356e-05,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.7
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 571
+Post Cut Background Yield: 12573
+Post Cut Total Yield: 13144
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.847181 | 0.617231
+Signal Significance: 15.1104
+Signal Yield Over Error: 17.7282
+Chi-Squared/ndf: 0.952718
+Fit Result: (status=0,FCNmin=-447145,EDM=0.00014519,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.725
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 558
+Post Cut Background Yield: 12291
+Post Cut Total Yield: 12849
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.827893 | 0.603387
+Signal Significance: 15.0551
+Signal Yield Over Error: 17.6353
+Chi-Squared/ndf: 0.95775
+Fit Result: (status=0,FCNmin=-437520,EDM=0.000183687,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.75
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 549
+Post Cut Background Yield: 11972
+Post Cut Total Yield: 12521
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.81454 | 0.587727
+Signal Significance: 15.1784
+Signal Yield Over Error: 17.5967
+Chi-Squared/ndf: 0.990527
+Fit Result: (status=0,FCNmin=-426789,EDM=0.000273501,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.775
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 537
+Post Cut Background Yield: 11607
+Post Cut Total Yield: 12144
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.796736 | 0.569809
+Signal Significance: 15.2634
+Signal Yield Over Error: 17.5724
+Chi-Squared/ndf: 1.03021
+Fit Result: (status=0,FCNmin=-414092,EDM=0.000516096,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.8
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 520
+Post Cut Background Yield: 11222
+Post Cut Total Yield: 11742
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.771513 | 0.550908
+Signal Significance: 15.1763
+Signal Yield Over Error: 17.4836
+Chi-Squared/ndf: 1.05337
+Fit Result: (status=0,FCNmin=-399567,EDM=0.000182275,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.825
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 491
+Post Cut Background Yield: 10795
+Post Cut Total Yield: 11286
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.728487 | 0.529946
+Signal Significance: 14.9492
+Signal Yield Over Error: 17.1727
+Chi-Squared/ndf: 1.03634
+Fit Result: (status=0,FCNmin=-382434,EDM=7.9604e-05,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.85
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 466
+Post Cut Background Yield: 10274
+Post Cut Total Yield: 10740
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.691395 | 0.504369
+Signal Significance: 14.8068
+Signal Yield Over Error: 16.8822
+Chi-Squared/ndf: 1.04553
+Fit Result: (status=0,FCNmin=-361615,EDM=2.72008e-05,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.875
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 437
+Post Cut Background Yield: 9631
+Post Cut Total Yield: 10068
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.648368 | 0.472803
+Signal Significance: 14.4439
+Signal Yield Over Error: 16.5095
+Chi-Squared/ndf: 1.03237
+Fit Result: (status=0,FCNmin=-335263,EDM=8.65305e-06,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.9
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 391
+Post Cut Background Yield: 8788
+Post Cut Total Yield: 9179
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.580119 | 0.431419
+Signal Significance: 13.9106
+Signal Yield Over Error: 15.7739
+Chi-Squared/ndf: 0.931911
+Fit Result: (status=0,FCNmin=-302912,EDM=2.26318e-05,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.925
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 352
+Post Cut Background Yield: 7572
+Post Cut Total Yield: 7924
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.522255 | 0.371723
+Signal Significance: 14.2178
+Signal Yield Over Error: 15.5467
+Chi-Squared/ndf: 1.01644
+Fit Result: (status=0,FCNmin=-259052,EDM=8.55225e-05,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.95
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 258
+Post Cut Background Yield: 6011
+Post Cut Total Yield: 6269
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.382789 | 0.295091
+Signal Significance: 12.6122
+Signal Yield Over Error: 13.5035
+Chi-Squared/ndf: 0.932533
+Fit Result: (status=0,FCNmin=-198362,EDM=0.000103108,covQual=3)
+
+
+-----------------------------------------------------
+
+RESULTS FOR POST-CUT FIT AFTER APPLYING CUT-STRING: MLP > 0.975
+**********
+Full Range Yield Results:
+Post Cut Signal Yield: 141
+Post Cut Background Yield: 3677
+Post Cut Total Yield: 3818
+**********
+Efficiency, FoM, and Goodness-of-Fit Results:
+Signal and Background efficiency (Seff | Beff): 0.209199 | 0.180511
+Signal Significance: 10.0774
+Signal Yield Over Error: 10.0507
+Chi-Squared/ndf: 0.889102
+Fit Result: (status=0,FCNmin=-110474,EDM=0.00063025,covQual=3)
+

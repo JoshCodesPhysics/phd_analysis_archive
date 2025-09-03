@@ -1,0 +1,274 @@
+000 (5636736.009.000) 02/07 12:43:21 Job submitted from host: <137.138.55.115:9618?addrs=137.138.55.115-9618+[2001-1458-d00-17--12a]-9618&alias=bigbird23.cern.ch&noUDP&sock=schedd_590833_df83>
+...
+040 (5636736.009.000) 02/07 13:04:46 Started transferring input files
+	Transferring to host: <128.142.248.42:9618?addrs=128.142.248.42-9618+[2001-1458-301-73--100-11a]-9618&alias=b9g23p2144.cern.ch&noUDP&sock=slot1_40_2096165_9ed1_31218>
+...
+040 (5636736.009.000) 02/07 13:04:46 Finished transferring input files
+...
+001 (5636736.009.000) 02/07 13:04:47 Job executing on host: <128.142.248.42:9618?addrs=128.142.248.42-9618+[2001-1458-301-73--100-11a]-9618&alias=b9g23p2144.cern.ch&noUDP&sock=startd_118633_f2f2>
+...
+006 (5636736.009.000) 02/07 13:04:55 Image size of job updated: 221804
+	217  -  MemoryUsage of job (MB)
+	221712  -  ResidentSetSize of job (KB)
+...
+006 (5636736.009.000) 02/07 13:05:01 Image size of job updated: 232544
+	217  -  MemoryUsage of job (MB)
+	221896  -  ResidentSetSize of job (KB)
+...
+040 (5636736.009.000) 02/07 13:05:01 Started transferring output files
+...
+040 (5636736.009.000) 02/07 13:05:01 Finished transferring output files
+...
+005 (5636736.009.000) 02/07 13:05:01 Job terminated.
+	(1) Normal termination (return value 1)
+		Usr 0 00:00:09, Sys 0 00:00:04  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:09, Sys 0 00:00:04  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	7398  -  Run Bytes Sent By Job
+	67984  -  Run Bytes Received By Job
+	7398  -  Total Bytes Sent By Job
+	67984  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :                 1         1 
+	   Disk (KB)            :      101       75   3069111 
+	   Memory (MB)          :      217     2000      2000 
+
+	Job terminated of its own accord at 2024-02-07T12:05:01Z.
+...
+000 (5637266.009.000) 02/07 17:41:40 Job submitted from host: <137.138.55.115:9618?addrs=137.138.55.115-9618+[2001-1458-d00-17--12a]-9618&alias=bigbird23.cern.ch&noUDP&sock=schedd_590833_df83>
+...
+040 (5637266.009.000) 02/07 22:00:50 Started transferring input files
+	Transferring to host: <128.142.60.33:9618?addrs=128.142.60.33-9618+[2001-1458-301-22--100-20]-9618&alias=b9s05p8893.cern.ch&noUDP&sock=slot1_20_62464_49e5_23922>
+...
+040 (5637266.009.000) 02/07 22:00:50 Finished transferring input files
+...
+001 (5637266.009.000) 02/07 22:00:51 Job executing on host: <128.142.60.33:9618?addrs=128.142.60.33-9618+[2001-1458-301-22--100-20]-9618&alias=b9s05p8893.cern.ch&noUDP&sock=startd_62425_efa9>
+...
+006 (5637266.009.000) 02/07 22:00:59 Image size of job updated: 35768
+	35  -  MemoryUsage of job (MB)
+	35648  -  ResidentSetSize of job (KB)
+...
+006 (5637266.009.000) 02/07 22:05:59 Image size of job updated: 7827804
+	7645  -  MemoryUsage of job (MB)
+	7827760  -  ResidentSetSize of job (KB)
+...
+006 (5637266.009.000) 02/07 22:11:00 Image size of job updated: 7827812
+	7645  -  MemoryUsage of job (MB)
+	7827760  -  ResidentSetSize of job (KB)
+...
+006 (5637266.009.000) 02/07 22:16:01 Image size of job updated: 7827980
+	7645  -  MemoryUsage of job (MB)
+	7827860  -  ResidentSetSize of job (KB)
+...
+006 (5637266.009.000) 02/07 22:21:01 Image size of job updated: 7828028
+	7645  -  MemoryUsage of job (MB)
+	7827860  -  ResidentSetSize of job (KB)
+...
+006 (5637266.009.000) 02/07 22:31:03 Image size of job updated: 7829808
+	7645  -  MemoryUsage of job (MB)
+	7827860  -  ResidentSetSize of job (KB)
+...
+006 (5637266.009.000) 02/07 23:36:08 Image size of job updated: 7830164
+	7645  -  MemoryUsage of job (MB)
+	7827860  -  ResidentSetSize of job (KB)
+...
+006 (5637266.009.000) 02/08 05:31:44 Image size of job updated: 9665528
+	8557  -  MemoryUsage of job (MB)
+	8761984  -  ResidentSetSize of job (KB)
+...
+006 (5637266.009.000) 02/08 05:36:44 Image size of job updated: 9665528
+	8705  -  MemoryUsage of job (MB)
+	8913624  -  ResidentSetSize of job (KB)
+...
+006 (5637266.009.000) 02/08 05:56:46 Image size of job updated: 9665528
+	8705  -  MemoryUsage of job (MB)
+	8913780  -  ResidentSetSize of job (KB)
+...
+040 (5637266.009.000) 02/09 01:18:24 Started transferring output files
+...
+040 (5637266.009.000) 02/09 01:18:24 Finished transferring output files
+...
+005 (5637266.009.000) 02/09 01:18:24 Job terminated.
+	(1) Normal termination (return value 1)
+		Usr 1 02:33:57, Sys 0 00:17:04  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 1 02:33:57, Sys 0 00:17:04  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	64965  -  Run Bytes Sent By Job
+	68140  -  Run Bytes Received By Job
+	64965  -  Total Bytes Sent By Job
+	68140  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :     0.97        1         1 
+	   Disk (KB)            :   164          75   3017470 
+	   Memory (MB)          :  8705        2000      2000 
+
+	Job terminated of its own accord at 2024-02-09T00:18:24Z.
+...
+000 (5665813.009.000) 02/12 12:03:07 Job submitted from host: <137.138.55.115:9618?addrs=137.138.55.115-9618+[2001-1458-d00-17--12a]-9618&alias=bigbird23.cern.ch&noUDP&sock=schedd_590833_df83>
+...
+000 (9331678.009.000) 02/12 14:25:37 Job submitted from host: <188.185.114.121:9618?addrs=188.185.114.121-9618+[2001-1458-d00-a--100-273]-9618&alias=bigbird19.cern.ch&noUDP&sock=schedd_8085_374b>
+...
+009 (5665813.009.000) 02/12 14:26:02 Job was aborted.
+	via condor_rm (by user jhorswil)
+...
+040 (9331678.009.000) 02/13 01:00:54 Started transferring input files
+	Transferring to host: <188.184.185.81:9618?addrs=188.184.185.81-9618+[2001-1458-301-52--100-50]-9618&alias=b9g37p1852.cern.ch&noUDP&sock=slot1_3_3341194_2e76_4013>
+...
+040 (9331678.009.000) 02/13 01:00:54 Finished transferring input files
+...
+001 (9331678.009.000) 02/13 01:00:55 Job executing on host: <188.184.185.81:9618?addrs=188.184.185.81-9618+[2001-1458-301-52--100-50]-9618&alias=b9g37p1852.cern.ch&noUDP&sock=startd_5090_e525>
+...
+006 (9331678.009.000) 02/13 01:01:03 Image size of job updated: 1508
+	2  -  MemoryUsage of job (MB)
+	1508  -  ResidentSetSize of job (KB)
+...
+006 (9331678.009.000) 02/13 01:05:23 Image size of job updated: 4084780
+	3990  -  MemoryUsage of job (MB)
+	4084780  -  ResidentSetSize of job (KB)
+...
+040 (9331678.009.000) 02/13 01:05:23 Started transferring output files
+...
+040 (9331678.009.000) 02/13 01:05:23 Finished transferring output files
+...
+005 (9331678.009.000) 02/13 01:05:24 Job terminated.
+	(1) Normal termination (return value 1)
+		Usr 0 00:01:13, Sys 0 00:00:11  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:01:13, Sys 0 00:00:11  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	27465  -  Run Bytes Sent By Job
+	68139  -  Run Bytes Received By Job
+	27465  -  Total Bytes Sent By Job
+	68139  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :                 1         1 
+	   Disk (KB)            :      119       75   2865216 
+	   Memory (MB)          :     3990     2000      2000 
+
+	Job terminated of its own accord at 2024-02-13T00:05:23Z.
+...
+000 (9334205.009.000) 02/13 18:03:02 Job submitted from host: <188.185.114.121:9618?addrs=188.185.114.121-9618+[2001-1458-d00-a--100-273]-9618&alias=bigbird19.cern.ch&noUDP&sock=schedd_8085_374b>
+...
+040 (9334205.009.000) 02/13 23:57:22 Started transferring input files
+	Transferring to host: <128.142.60.89:9618?addrs=128.142.60.89-9618+[2001-1458-301-22--100-58]-9618&alias=b9s05p9234.cern.ch&noUDP&sock=slot1_31_2938_d631_24310>
+...
+040 (9334205.009.000) 02/13 23:57:22 Finished transferring input files
+...
+001 (9334205.009.000) 02/13 23:57:23 Job executing on host: <128.142.60.89:9618?addrs=128.142.60.89-9618+[2001-1458-301-22--100-58]-9618&alias=b9s05p9234.cern.ch&noUDP&sock=startd_2879_5540>
+...
+006 (9334205.009.000) 02/13 23:57:32 Image size of job updated: 23320
+	23  -  MemoryUsage of job (MB)
+	23136  -  ResidentSetSize of job (KB)
+...
+006 (9334205.009.000) 02/14 00:02:33 Image size of job updated: 8358532
+	4095  -  MemoryUsage of job (MB)
+	4192600  -  ResidentSetSize of job (KB)
+...
+040 (9334205.009.000) 02/14 00:03:30 Started transferring output files
+...
+040 (9334205.009.000) 02/14 00:03:30 Finished transferring output files
+...
+005 (9334205.009.000) 02/14 00:03:30 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:01:22, Sys 0 00:00:15  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:01:22, Sys 0 00:00:15  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	162583  -  Run Bytes Sent By Job
+	68139  -  Run Bytes Received By Job
+	162583  -  Total Bytes Sent By Job
+	68139  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        1         1 
+	   Disk (KB)            :      259       75   2903022 
+	   Memory (MB)          :     4095     2000      2000 
+
+	Job terminated of its own accord at 2024-02-13T23:03:30Z.
+...
+000 (9336984.007.000) 02/15 18:03:30 Job submitted from host: <188.185.114.121:9618?addrs=188.185.114.121-9618+[2001-1458-d00-a--100-273]-9618&alias=bigbird19.cern.ch&noUDP&sock=schedd_8085_374b>
+...
+040 (9336984.007.000) 02/15 23:12:35 Started transferring input files
+	Transferring to host: <128.142.60.164:9618?addrs=128.142.60.164-9618+[2001-1458-301-22--100-a3]-9618&alias=b9s05p0387.cern.ch&noUDP&sock=slot1_18_3957875_bbcb_27368>
+...
+040 (9336984.007.000) 02/15 23:12:35 Finished transferring input files
+...
+001 (9336984.007.000) 02/15 23:12:36 Job executing on host: <128.142.60.164:9618?addrs=128.142.60.164-9618+[2001-1458-301-22--100-a3]-9618&alias=b9s05p0387.cern.ch&noUDP&sock=startd_3957837_8fcc>
+...
+006 (9336984.007.000) 02/15 23:12:44 Image size of job updated: 168424
+	165  -  MemoryUsage of job (MB)
+	168400  -  ResidentSetSize of job (KB)
+...
+006 (9336984.007.000) 02/15 23:14:11 Image size of job updated: 8305048
+	2848  -  MemoryUsage of job (MB)
+	2915724  -  ResidentSetSize of job (KB)
+...
+040 (9336984.007.000) 02/15 23:14:11 Started transferring output files
+...
+040 (9336984.007.000) 02/15 23:14:12 Finished transferring output files
+...
+005 (9336984.007.000) 02/15 23:14:12 Job terminated.
+	(1) Normal termination (return value 1)
+		Usr 0 00:01:11, Sys 0 00:00:09  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:01:11, Sys 0 00:00:09  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	27395  -  Run Bytes Sent By Job
+	68160  -  Run Bytes Received By Job
+	27395  -  Total Bytes Sent By Job
+	68160  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :                 1         1 
+	   Disk (KB)            :      121       75   2984316 
+	   Memory (MB)          :     2848     2000      2000 
+
+	Job terminated of its own accord at 2024-02-15T22:14:11Z.
+...
+000 (9338336.007.000) 02/16 14:09:14 Job submitted from host: <188.185.114.121:9618?addrs=188.185.114.121-9618+[2001-1458-d00-a--100-273]-9618&alias=bigbird19.cern.ch&noUDP&sock=schedd_8085_374b>
+...
+009 (9338336.007.000) 02/16 14:19:38 Job was aborted.
+	via condor_rm (by user jhorswil)
+...
+000 (9338341.007.000) 02/16 15:25:55 Job submitted from host: <188.185.114.121:9618?addrs=188.185.114.121-9618+[2001-1458-d00-a--100-273]-9618&alias=bigbird19.cern.ch&noUDP&sock=schedd_8085_374b>
+...
+040 (9338341.007.000) 02/17 00:32:47 Started transferring input files
+	Transferring to host: <128.142.60.121:9618?addrs=128.142.60.121-9618+[2001-1458-301-22--100-78]-9618&alias=b9s05p9702.cern.ch&noUDP&sock=slot1_24_110766_6ad1_33666>
+...
+040 (9338341.007.000) 02/17 00:32:47 Finished transferring input files
+...
+001 (9338341.007.000) 02/17 00:32:48 Job executing on host: <128.142.60.121:9618?addrs=128.142.60.121-9618+[2001-1458-301-22--100-78]-9618&alias=b9s05p9702.cern.ch&noUDP&sock=startd_110728_c6c9>
+...
+006 (9338341.007.000) 02/17 00:32:57 Image size of job updated: 21880
+	22  -  MemoryUsage of job (MB)
+	21632  -  ResidentSetSize of job (KB)
+...
+006 (9338341.007.000) 02/17 00:37:58 Image size of job updated: 8358812
+	3678  -  MemoryUsage of job (MB)
+	3765692  -  ResidentSetSize of job (KB)
+...
+006 (9338341.007.000) 02/17 00:39:53 Image size of job updated: 8358812
+	3731  -  MemoryUsage of job (MB)
+	3820036  -  ResidentSetSize of job (KB)
+...
+040 (9338341.007.000) 02/17 00:39:53 Started transferring output files
+...
+040 (9338341.007.000) 02/17 00:39:53 Finished transferring output files
+...
+005 (9338341.007.000) 02/17 00:39:53 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:01:24, Sys 0 00:00:15  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:01:24, Sys 0 00:00:15  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	402289  -  Run Bytes Sent By Job
+	78849  -  Run Bytes Received By Job
+	402289  -  Total Bytes Sent By Job
+	78849  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :     0.02        1         1 
+	   Disk (KB)            :   504         100   2881548 
+	   Memory (MB)          :  3731        2000      2000 
+
+	Job terminated of its own accord at 2024-02-16T23:39:53Z.
+...

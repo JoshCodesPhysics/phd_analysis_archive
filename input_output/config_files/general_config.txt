@@ -1,0 +1,301 @@
+# Rules:
+# 1) Comma delimiter
+# 2) '#' indicates line is not read/comment line
+# 3) Follow vector element order indicated by instructional comments
+# 4) Enter data immediately after variable name, e.g, variable_name,data
+#
+# ------------------------ FITTING & PLOTTING INPUTS --------------------------------
+#
+# NTUPLE PATHS
+rd_path,/eos/lhcb/user/j/jhorswil/B2DD_data/early_files/B2DD_runII.root
+mc_path,/eos/lhcb/user/j/jhorswil/B2DD_data/early_files/B2DD_runII_MC.root
+#
+# DECAY TTREE PATH WITHIN ROOT FILE
+decay_tree,TupleB02DsD_Ds2kkpi_D2kpipi/DecayTree
+#
+# MC OR REAL DATA BOOLEAN
+mc_or_rd,false
+#
+# CHOOSE B0 OR BS AS SIGNAL AND THE OTHER AS BACKGROUND
+# B0 is signal and Bs is background (true) or vice versa (false)
+b0_or_bs_signal,false
+#
+# DIRECTORY FOR SAVING PLOTS
+plot_dir,/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/saved_plots/
+#
+# CUT STRING FOR DISTRIBUTION
+# For plotting only the distribution (before and) after the cut. Set to true for no cut. This is also
+# used by the tmva_application script (optimal_cut_string)
+# cut_string_example,MLP > 0.55 && p1_PIDK > 7 && p2_PIDK > 7 && p3_PIDK < 0 && z1_PIDK > 7 && z2_PIDK < 0 && z3_PIDK < 0 && B0_DTF_CHI2 > 0 && B0_IPCHI2_OWNPV < 15 && Ds_M < 1983.34 && Ds_M > 1953.34 && Dm_M < 1884.65 && Dm_M > 1854.65 
+cut_string_example,true
+#
+# OBSERVABLE INFO STRINGS
+# Enter as: 1) observable name, 2) observable type, 3) x axis title, 4) x axis units 5) number of bins,
+# 6) minimum observable value, 7) maximum observable value 8) Maximum y scale value (min is zero)
+observable_strings,B0_DTF_M_Bc,m,m_{D_{s}^{+} D^{-}},MeV/c^{2},150,5150,5450,10000
+# observable_strings,Ds_M,m,m_{KK\pi},MeV/c^{2},150,1904,2034,5000
+#
+# CUT INFO STRINGS
+# Enter as: 1) cut variable, 2) inequality symbol, 3) cut units, 4) mc background filter
+# For the MVA cut (uncomment if required)
+cut_info,MLP,>,No Units,B0_BKGCAT==0
+#
+# CUT RANGE VALUES
+# Start, stop, number of steps
+cut_range_values,0,1,40
+#
+# PLOT_BOOLEANS
+# 1) plot distribution (true) or yields instead (false)
+# 2) If plotting yields (parameter (1) must be false) then plot yields
+# for both MC and Real data (true) or not (false)
+plot_observable,true
+plot_mc_and_data,false
+#
+# VERBOSE FIT INFORMATION PRINTING
+# -1 is least verbose, 0 and 1 are more and most verbose respectively
+verbose_int,1
+#
+# YIELD PLOT BOOLEANS
+# Decide which yield plots will be generated in order:
+# Signal efficiency, background efficiency, total yield, signal significance, signal yield/error, reduced chi-squared
+yield_plot_selections,false,false,false,true,true,false
+#
+# STARTING YIELDS
+# Enter as: signal yield initial value, signal yield maximum value, background yield initial value,
+# background yield maximum value (minimum values are hardcoded to 0).
+starting_yields,50000,1000000,5000,1000000
+#
+# SIGMA AND MEAN FOR BOTH GAUSSIANS
+# Enter as initial value, min value, max value
+sigma0,6.5,5,21
+mean0,1984,1944,1994
+sigma1,7.5,5,21
+mean1,1980,1944,1994
+#
+# EXPONENTIAL BACKGROUND COEFFICIENT
+# Same rules as above
+combinatorial_parameters,-0.005,-0.02,0.02
+#
+# CRUIJFF PARAMETER VALUES
+# b0 mean minmax, bs mean minmax, sigmaR minmax for both
+cruijff_mean_sigmar_limits,5273,5387,5360,5373,3,13
+#
+# GENERATE AND FIT MODEL FOR D MESON OR B MESON
+# True: D meson is modelled. False: B meson is modelled
+fit_d_or_b,false 
+#
+# BACKGROUND PEAK RANGE MINIMUM AND MAXIMUM VALUES FOR SIGNIFICANCE CALCULATION
+# If b0_or_bs is true, set B0 peak range values, and false, set Bs peak range values
+# B0 range
+# peak_min,5250
+# peak_max,5300
+# Ignore: 1.5 sigma for background range (signal is 2 * background range, better uncertainty determination)
+#
+# Code has been edited now so that background and signal windows are the same for sig significance cut
+# So the m(Bs) window below is doubled to 3 sigma for both
+# Bs range
+peak_min,5347
+peak_max,5379
+#
+# PLOT METHOD
+# Use Tim's plotting method (true) or my RooPlot method (false)
+plot_method,false
+# SKIP RESIDUAL PLOT FOR CHARMLESS BACKGROUND FITS
+skip_residuals,false
+# SKIP RESIDUAL PLOT FOR DEFAULT PLOT
+default_skip_residuals,false
+# --------------------------- MVA TRAINING INPUTS ---------------------------------
+#
+# OUTPUT ROOT FILE DIRECTORY
+output_root_dir,/eos/lhcb/user/j/jhorswil/B2DD_data/modified_root_files/
+#
+# OUTPUT ROOT FILENAMES
+outfile_name,TMVA_B0_M_output.root
+#
+# FACTORY AND DATALOADER OPTION STRINGS
+factory_options,!V:!Silent:Color:DrawProgressBar:Transformations=I;D;P;G,D:AnalysisType=Classification
+dataloader_options,nTrain_Signal=50000:nTrain_Background=20000:SplitMode=Random:NormMode=NumEvents:!V
+#
+# METHOD AND VARIABLE INPUT FILES
+read_method_file,/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/input_files/read_methods_b_select.txt
+variable_input_file,/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/input_files/read_variables_b_select.txt
+#
+# SIGNAL AND BACKGROUND CUT RANGES FOR TRAINING
+signal_cut,B0_DTF_M_Bc > 5150 && B0_DTF_M_Bc < 5450
+background_cut,B0_DTF_M_Bc > 5450
+#
+# MC CUTS TO REDUCE DISPARITIES TO REAL DATA
+extra_mc_cuts,B0_BKGCAT==0 && B0_DTF_CHI2 > 0 && B0_IPCHI2_OWNPV < 15
+#
+# WEIGHTS
+signal_weights,1.0
+background_weights,1.0
+#
+# ---------------------------- MVA APPLICATION INPUTS -----------------------------
+#
+# SNAPSHOT FILE OUTPUT DIRECTORY
+snap_output_dir,/eos/lhcb/user/j/jhorswil/B2DD_data/modified_root_files/
+#
+# MVA TRAINING OUTPUT WEIGHTS FILE
+weights_file,/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/output_files/dataset/weights/b_mva_training_MLP.weights.xml
+#
+# MVA NAME
+mva_name,MLP
+#
+# COLUMNS/BRANCHES TO SNAPSHOT TO ROOT FILE
+columns_for_snapshot,B0_DTF_M_Bc,B0_DTF_CHI2,B0_IPCHI2_OWNPV,MLP,Ds_M,Dm_M,Ds_M13,Ds_M23,p1_PIDK,p2_PIDK,p3_PIDK,z1_PIDK,z2_PIDK,z3_PIDK
+#
+# OPTIMAL MVA REQUIREMENT
+optimal_mva_req,MLP > 0.6
+# optimal_mva_req,MLP > 0.55
+#
+# MASS, DTF and B0 IPCHI2 REQUIREMENTS
+mass_dtf_ipchi2_req,B0_DTF_CHI2 > 0 && Ds_M < 1983.34 && Ds_M > 1953.34 && Dm_M < 1884.65 && Dm_M > 1854.65 && B0_IPCHI2_OWNPV < 15
+#
+# OPTIMAL PIDK REQUIREMENTS
+optimal_pidk_req,p1_PIDK > 6 && p2_PIDK > 6 && p3_PIDK < 0 && z1_PIDK > 6 && z2_PIDK < 0 && z3_PIDK < 0
+#
+# TRIGGER DECISION REQUIREMENTS
+trigger_req,(B0_L0HadronDecision_TOS == 1 || B0_L0Global_TIS == 1) && (B0_Hlt1TrackAllL0Decision_TOS == 1 || B0_Hlt1TrackMVADecision_TOS == 1) && (B0_Hlt2Topo2BodyDecision_TOS == 1 || B0_Hlt2Topo3BodyDecision_TOS == 1 || B0_Hlt2Topo4BodyDecision_TOS == 1 || B0_Hlt2Topo2BodyBBDTDecision_TOS == 1 || B0_Hlt2Topo3BodyBBDTDecision_TOS == 1 || B0_Hlt2Topo4BodyBBDTDecision_TOS == 1)
+#
+include_pidk_req,true
+#
+# TRUEID MATCHING
+truth_id_selection,abs(p1_TRUEID) == 321 && abs(p2_TRUEID) == 321 && abs(p3_TRUEID) == 211 && abs(z1_TRUEID) == 321 && abs(z2_TRUEID) == 211 && abs(z3_TRUEID) == 211
+#
+# B0 BACKGROUND CATEGORY REQUIREMENT
+b0_bkg_req,B0_BKGCAT == 0
+#
+#
+# PRESELECTION ONLY BOOLEAN
+# True if only the preselecton is to be used in the selection generation
+preselection_only,true
+# EXTRA MC CUT STRINGS (NOT IN USE)
+# Format point: The first element must be the MC Background variable to be added to the MC snapshot (e.g B0_BKGCAT).
+# The rest of the vector elements are any extra MC cut strings to be applied so as to equalise the cuts made on the MC and RD tuples
+# extra_mc_cut_strings,B0_BKGCAT,MLP > 0.55 && B0_DTF_CHI2 > 0 && abs(p1_TRUEID) == 321 && abs(p2_TRUEID) == 321 && abs(p3_TRUEID) == 211 && abs(z1_TRUEID) == 321 && abs(z2_TRUEID) == 211 && abs(z3_TRUEID) == 211 && B0_IPCHI2_OWNPV < 15 && Ds_M < 1983.34 && Ds_M > 1953.34 && Dm_M < 1884.65 && Dm_M > 1854.65 
+#
+# EXTRA RD CUT STRING (NOT IN USE)
+# No formatting. Include cut string as required for real data
+# extra_rd_cut_string,MLP > 0.55 && B0_DTF_CHI2 > 0 && Ds_M < 1983.34 && Ds_M > 1953.34 && Dm_M < 1884.65 && Dm_M > 1854.65 && p1_PIDK > 7 && p2_PIDK > 7 && p3_PIDK < 0 && z1_PIDK > 7 && z2_PIDK < 0 && z3_PIDK < 0 && B0_IPCHI2_OWNPV < 15 
+#
+# CLASSIFIERS BEING PLOTTED IN ROC CURVE
+# KNN and PDERS seems to cause issues here
+trained_classifiers,BDT,BDTD,BDTF,CFMlpANN,DNN_CPU,FDA_GA,LD,Likelihood,MLP
+# --------------------- CPV FIT INPUTS ------------------------------
+#
+# CHARGED PARTICLE ID
+# e.g, 321 for K+ or 211 for Pi+
+particle_id,211
+#
+# NEW PARTICLE ID BRANCH NAME
+# Name of the new charge identifier branch
+id_branch,p3_ID_CB
+#
+# A_CP MIN AND MAX VALUES
+acp_params,-1,1
+#
+# CONDUCT FIT WITH REAL CHARGES (unblinded)
+blinded_acp_study,true
+#
+# REAL CHARGE BRANCH FOR BLINDED STUDY
+real_charge_branch,p3_ID
+#
+# SPECIFIC YEARS AND POLARITIES TO INCLUDE IN DATA CPV FIT
+# Must generate the corresponding split data first, using split_by_year_and_polarity in sweight.cpp
+# Leave empty (e.g, specific_years,) if you want to use preselected or other singular dataset
+specific_years,2011,2012,2015,2016,2017,2018
+# specific_years,2015,2016
+#
+specific_polarities,MagDown,MagUp
+# specific_polarities,MagDown
+# ------------------- TOY STUDY INPUTS --------------------------
+#
+# A_CP TOY MINMAX AND RESOLUTION (STEP SIZE)
+initial_acp_minmaxres,-0.15,0.15,0.03
+# NUMBER OF TOY SAMPLES
+samples,10000
+#
+# CALCULATE STUDY IN PARALLEL BOOLEAN
+# Determine whether to calculate all study points in parallel on htcondor
+parallel_study,false
+# ---------------- SEEDED ARAW STUDY INPUTS ---------------------
+#
+# A_RAW SEEDED DISTRIBUTION NUMBER OF BINS
+nbins_seeded,50
+#
+# NUMBER OF NEW CB BRANCHES
+# e.g, 100 if you want 100 different seeds to generate charge 100 branches
+# new_cb_branches,100
+new_cb_branches,1
+#
+# --------------- PIDGEN2 INPUTS ------------------
+#
+# DIRECTORIES OF MC AND DATA FILES SPLIT BY YEAR AND POLARITY
+mc_path_year_polarity,/eos/lhcb/user/t/tevans/B2DD/mc/
+rd_path_year_polarity,/eos/lhcb/user/t/tevans/B2DD/data/
+# TREENAME FOR PIDGEN2 OUTPUT TUPLE
+pidgen_tree,DecayTree
+# SUFFIX FOR B2DD TRACKS FROM PIDGEN CORRECTED MC FILE
+pidgen_suffix,_pidk_pidgen_default
+# TRACKNAMES
+pidgen_tracks,p1,p2,p3,z1,z2,z3
+pidgen_track_pidcuts,>4,>4,<4,>4,<4,<4
+# PIDK SELECTION FOR DATA MC COMPARISON
+# Need to add this to the generic inputs and then cycle through
+# YEARS OF DATA TO INCLUDE IN SPLIT AND COMBINATION BEFORE AND AFTER PIDGEN2 CORRECTION RESPECTIVELY
+pidgen_years,2011,2012,2015,2016,2017,2018
+# ASSOCIATED STRIPPING LINES
+pidgen_stripping_lines,s21r1,s21,s24r2,s28r1,s29r2,s34
+# NUMBER OF FILES PER YEAR
+pidgen_data_counts,6,23,3,16,8,9
+#
+# ADD NTRACKS TO SPLIT SNAPSHOTTED NTUPLES
+add_ntracks,true
+# -------------- PIDCORR INPUTS ------------------
+pidcorr_suffix,_PIDK_corr
+#
+# ------------- PIDK SCAN INPUTS --------------
+# Minima and maxima of PIDK significance scan
+kaon_pidk_minmax,1,8
+pion_pidk_minmax,-5,10
+selection_scan_option,2
+#
+# ---------- SWEIGHT ADET INPUTS -------------
+# SNAPSHOT THE SWEIGHT COLUMNS FOR KPI ASYMMETRY INPUT AND OTHER THINGS
+snap_sweights,true
+# OBTAIN PATHS FOR SPLIT DATA (0), CROSS CHECK DATA (1), COMBINED SPLIT DATA WITH SELECTION PRE-APPLIED (2) OR ALL COMBINED RAW DATA (3)
+data_collection_option,2
+# CUT FOR MULTIPLE TRACKS TO OBTAIN DIFFERENT REGIONS OF THE PT AND ETA SPECTRUM
+multidimensional_cuts,false
+#
+# OUTPUT DIRECTORY FOR KPI ASYMMETRY TOOL RESULTS
+kpi_asymmetry_output_dir,/eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/
+#
+# READ RESULTS PER REGION OF KINEMATIC SPECTRUM (CROSS CHECK) OR PER POLARITY
+cross_check,false
+#
+# CHOOSE TO OBTAIN RESULTS FROM REWEIGHTING KPIPI AND KSPI USING GBR REWEIGHTER INSTEAD OF BINNED REWEIGHTING
+gbr_kpi_asym,true
+# USE GBR WEIGHTS IN MC - DATA COMPARISONS
+gbr_reweighted,true
+# ALTERNATIVE KPI PAIR, OPTIONS (0: z1, z2 - default; 1: p1, p3; 2: p2, z3)
+alternative_kpi,0
+# ----------- PIDCALIB INPUTS ------------
+#
+# PATH TO PIDCALIB EFFICIENCY TREES
+pidcalib_output,/eos/lhcb/user/j/jhorswil/pidcalib_output/
+# YEARS OF EXISTING MC NTUPLES
+mc_years,2011,2012,2015,2016,2017,2018
+#
+# -------- GANGA INPUTS -----------
+# MC GANGA FILE STORAGE DIRECTORY
+ganga_storage_path,/eos/lhcb/user/j/jhorswil/B2DD_data/ganga_output/
+# MC GANGA OUTPUT DIRECTORY
+ganga_output_dir,/afs/cern.ch/user/j/jhorswil/gangadir/workspace/jhorswil/LocalXML/
+# JOB NUMBERS OF GANGA JOBS PRODUCING MC
+magup_job_numbers,46,48,50,52,54,56
+magdown_job_numbers,47,49,51,53,55,57
+#
+# L0 TOS ASYMMETRY INPUTS
+lzero_efficiency_dir,/afs/cern.ch/work/j/jhorswil/BDD_analysis/lzero_hadron_asymmetry_files/

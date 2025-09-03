@@ -1,0 +1,81 @@
+# everything is relative to location of this file
+
+executable              = Adet_from_condor.sh
+universe                = vanilla
+getenv                  = True
+
+arguments               = $(year) $(polarity) $(n_estimators) $(learning_rate) $(max_depth) $(args)
+
+script_dir 		= /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/tool_scripts/aodhan_reweighting_scripts
+
+# if [ $# -gt 6 ]
+# then
+# ccs = $(cross_check_scales[$7])
+# ccv = $(cross_check_variables[$8])
+# cct = $(cross_check_tracks[$9])
+# directory = "$(directory)_$(ccs)_$(ccv)_FOR_$(cct)"
+# year_pol = "$(year_pol)_$(ccs)_$(ccv)_FOR_$(cct)"
+# fi
+
+# output_dir 		= $(script_dir)/$(year)_$(polarity)_mc_gbr_cluster_output
+
+# Need to alter these
+transfer_input_files    = $(script_dir)/reweight_control_modes.py, $(script_dir)/plot_reweighted_control_modes.py, $(script_dir)/fit_control_modes.py
+
+log                     = $(script_dir)/Adet_logs/condor_$(year)_$(polarity)_$(n_estimators)_$(learning_rate)_$(max_depth)$(args).log
+output                  = $(script_dir)/Adet_logs/output_$(year)_$(polarity)_$(n_estimators)_$(learning_rate)_$(max_depth)$(args).txt
+error                   = $(script_dir)/Adet_logs/errors_$(year)_$(polarity)_$(n_estimators)_$(learning_rate)_$(max_depth)$(args).txt
+should_transfer_files   = Yes
+when_to_transfer_output = ON_EXIT
+
+# espresso: 20 minutes
+# microcentury: 1 hour
+# longlunch: = 2 hours
+# workday: 8 hours
+# tomorrow: 1 day
+# testmatch: 3 days
+# nextweek: 1 week
++JobFlavour             = "nextweek"
+
+notify_user             = joshua.ethan.horswill@cern.ch
+notification            = Error
+
+queue year, polarity, n_estimators, learning_rate, max_depth, args from (
+    # 2011, magup, 100, 0.3, 3, --small-kpipi
+    # 2011, magup, 100, 0.3, 4, --small-kpipi
+    # 2011, magup, 100, 0.3, 5, --small-kpipi
+    # 2011, magup, 100, 0.3, 6, --small-kpipi
+    # 2011, magup, 100, 0.3, 7, --small-kpipi
+    # 2011, magup, 100, 0.3, 8, --small-kpipi
+    # 2011, magup, 100, 0.1, 3, --small-kpipi
+    # 2011, magup, 100, 0.1, 4, --small-kpipi
+    # 2011, magup, 100, 0.1, 5, --small-kpipi
+    # 2011, magup, 100, 0.1, 6, --small-kpipi
+    # 2011, magup, 100, 0.1, 7, --small-kpipi
+    # 2011, magup, 100, 0.1, 8, --small-kpipi
+    # 2011, magup, 500, 0.1, 3, --small-kpipi
+    # 2011, magup, 500, 0.1, 4, --small-kpipi
+    # 2011, magup, 500, 0.1, 5, --small-kpipi
+    # 2011, magup, 500, 0.1, 6, --small-kpipi
+    # 2011, magup, 500, 0.1, 7, --small-kpipi
+    # 2011, magup, 500, 0.1, 8, --small-kpipi
+    # 2011, magup, 500, 0.01, 3, --small-kpipi
+    # 2011, magup, 500, 0.01, 4, --small-kpipi
+    # 2011, magup, 500, 0.01, 5, --small-kpipi
+    # 2011, magup, 500, 0.01, 6, --small-kpipi
+    # 2011, magup, 500, 0.01, 7, --small-kpipi
+    # 2011, magup, 500, 0.01, 8, --small-kpipi
+    # 
+    2011, magup, 500, 0.1, 4
+    2011, magdown, 500, 0.1, 4
+    2012, magup, 500, 0.1, 4
+    2012, magdown, 500, 0.1, 4
+    # 2015, magup, 500, 0.1, 4
+    # 2015, magdown, 500, 0.1, 4
+    2016, magup, 500, 0.1, 4, --small-kpipi
+    2016, magdown, 500, 0.1, 4, --small-kpipi
+    2017, magup, 500, 0.1, 4, --small-kpipi
+    2017, magdown, 500, 0.1, 4, --small-kpipi
+    2018, magup, 500, 0.1, 4, --small-kpipi
+    2018, magdown, 500, 0.1, 4, --small-kpipi
+)

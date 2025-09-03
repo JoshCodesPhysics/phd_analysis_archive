@@ -1,0 +1,58 @@
+defaults:
+    application: DaVinci/v46r8
+    wg: B2OC
+    automatically_configure: yes
+    turbo: no
+    inform:
+        - joshua.ethan.horswill@cern.ch
+    options:
+        - ntuple_options.py
+    output: B2DD_MC.ROOT
+
+11296012_2011_MagDown:
+    input:
+        bk_query: "/MC/2011/11296012/Beam3500GeV-2011-MagDown-Nu2-Pythia8/Sim09l-ReDecay01/Trig0x40760037/Reco14c/Stripping21r1Filtered/B2DD.STRIP.DST"
+
+11296012_2011_MagUp:
+    input:
+        bk_query: "/MC/2011/11296012/Beam3500GeV-2011-MagUp-Nu2-Pythia8/Sim09l-ReDecay01/Trig0x40760037/Reco14c/Stripping21r1Filtered/B2DD.STRIP.DST"
+
+11296012_2012_MagDown:
+    input:
+        bk_query: "/MC/2012/11296012/Beam4000GeV-2012-MagDown-Nu2.5-Pythia8/Sim09l-ReDecay01/Trig0x409f0045/Reco14c/Stripping21Filtered/B2DD.STRIP.DST"
+
+11296012_2012_MagUp:
+    input:
+        bk_query: "/MC/2012/11296012/Beam4000GeV-2012-MagUp-Nu2.5-Pythia8/Sim09l-ReDecay01/Trig0x409f0045/Reco14c/Stripping21Filtered/B2DD.STRIP.DST"
+
+11296012_2015_MagDown:
+    input:
+        bk_query: "/MC/2015/11296012/Beam6500GeV-2015-MagDown-Nu1.6-25ns-Pythia8/Sim09h-ReDecay01/Trig0x411400a2/Reco15a/Turbo02/Stripping24r1Filtered/B2DD.STRIP.DST"
+
+11296012_2015_MagUp:
+    input:
+        bk_query: "/MC/2015/11296012/Beam6500GeV-2015-MagUp-Nu1.6-25ns-Pythia8/Sim09h-ReDecay01/Trig0x411400a2/Reco15a/Turbo02/Stripping24r1Filtered/B2DD.STRIP.DST"
+        
+11296012_2016_MagDown:
+    input:
+        bk_query: "/MC/2016/11296012/Beam6500GeV-2016-MagDown-Nu1.6-25ns-Pythia8/Sim09h-ReDecay01/Trig0x6138160F/Reco16/Turbo03a/Stripping28r1Filtered/B2DD.STRIP.DST" 
+
+11296012_2016_MagUp:
+    input:
+        bk_query: "/MC/2016/11296012/Beam6500GeV-2016-MagUp-Nu1.6-25ns-Pythia8/Sim09h-ReDecay01/Trig0x6138160F/Reco16/Turbo03a/Stripping28r1Filtered/B2DD.STRIP.DST" 
+
+11296012_2017_MagDown:
+    input:
+        bk_query: "/MC/2017/11296012/Beam6500GeV-2017-MagDown-Nu1.6-25ns-Pythia8/Sim09h-ReDecay01/Trig0x62661709/Reco17/Turbo04a-WithTurcal/Stripping29r2Filtered/B2DD.STRIP.DST"
+
+11296012_2017_MagUp:
+    input:
+        bk_query: "/MC/2017/11296012/Beam6500GeV-2017-MagUp-Nu1.6-25ns-Pythia8/Sim09h-ReDecay01/Trig0x62661709/Reco17/Turbo04a-WithTurcal/Stripping29r2Filtered/B2DD.STRIP.DST"
+
+11296012_2018_MagDown:
+    input:
+        bk_query: "/MC/2018/11296012/Beam6500GeV-2018-MagDown-Nu1.6-25ns-Pythia8/Sim09h-ReDecay01/Trig0x617d18a4/Reco18/Turbo05-WithTurcal/Stripping34Filtered/B2DD.STRIP.DST"
+
+11296012_2018_MagUp:
+    input:
+        bk_query: "/MC/2018/11296012/Beam6500GeV-2018-MagUp-Nu1.6-25ns-Pythia8/Sim09h-ReDecay01/Trig0x617d18a4/Reco18/Turbo05-WithTurcal/Stripping34Filtered/B2DD.STRIP.DST"

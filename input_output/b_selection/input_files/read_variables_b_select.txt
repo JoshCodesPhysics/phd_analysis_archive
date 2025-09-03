@@ -1,0 +1,8 @@
+endvertex B0_ENDVERTEX_CHI2 B0_ENDVERTEX_CHI2 1 1 1
+p_ipchi2 p$_IPCHI2_OWNPV log_p$_ipchi2:=log(p$_IPCHI2_OWNPV) 3 1 1
+z_ipchi2 z$_IPCHI2_OWNPV log_z$_ipchi2:=log(z$_IPCHI2_OWNPV) 3 1 1
+B0_RHO_BPV B0_RHO_BPV B0_RHO_BPV 1 1 1
+p_PT p$_PT p$_PT 3 1 1
+z_PT z$_PT z$_PT 3 1 1
+lifetime B0_TAU,B0_TAUERR B0_TAU/B0_TAUERR 1 2 1
+DIRA_OWNPV B0_DIRA_OWNPV log_dira:=log(1-B0_DIRA_OWNPV) 1 1 1

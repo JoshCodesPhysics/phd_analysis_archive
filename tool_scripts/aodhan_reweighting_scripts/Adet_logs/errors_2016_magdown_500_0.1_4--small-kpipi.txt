@@ -1,0 +1,930 @@
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/lib/python3.11/site-packages/uproot/interpretation/library.py:795: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[name] = series[name]
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:136: RuntimeWarning: invalid value encountered in scalar divide
+  target_to_before_ratio = [target[i]/before[i] for i in range(kw_args["bins"])]
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:137: RuntimeWarning: invalid value encountered in scalar divide
+  target_to_after_ratio = [target[i]/after[i] for i in range(kw_args["bins"])]
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:252: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  plt.savefig(f"{str(output_directory)}/kpipi_ptetaphi_reweightings.pdf")
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:252: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  plt.savefig(f"{str(output_directory)}/kpipi_ptetaphi_reweightings.pdf")
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:307: RuntimeWarning: invalid value encountered in scalar divide
+  target_to_before_ratio = [target[i]/before[i] for i in range(kw_args["bins"])]
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:308: RuntimeWarning: invalid value encountered in scalar divide
+  target_to_after_ratio = [target[i]/after[i] for i in range(kw_args["bins"])]
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:367: RuntimeWarning: divide by zero encountered in scalar divide
+  target_to_before_ratio = [target[i]/before[i] for i in range(kw_args["bins"])]
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:368: RuntimeWarning: divide by zero encountered in scalar divide
+  target_to_after_ratio = [target[i]/after[i] for i in range(kw_args["bins"])]
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:383: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  plt.savefig(f"{str(output_directory)}/kpipi_pxpypz_reweightings.pdf")
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:383: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  plt.savefig(f"{str(output_directory)}/kpipi_pxpypz_reweightings.pdf")
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:402: RuntimeWarning: invalid value encountered in scalar divide
+  target_to_before_ratio = [target[i]/before[i] for i in range(kw_args["bins"])]
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:403: RuntimeWarning: invalid value encountered in scalar divide
+  target_to_after_ratio = [target[i]/after[i] for i in range(kw_args["bins"])]
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:422: RuntimeWarning: invalid value encountered in scalar divide
+  target_to_before_ratio = [target[i]/before[i] for i in range(kw_args["bins"])]
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:423: RuntimeWarning: invalid value encountered in scalar divide
+  target_to_after_ratio = [target[i]/after[i] for i in range(kw_args["bins"])]
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:462: RuntimeWarning: invalid value encountered in scalar divide
+  target_to_before_ratio = [target[i]/before[i] for i in range(kw_args["bins"])]
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:462: RuntimeWarning: divide by zero encountered in scalar divide
+  target_to_before_ratio = [target[i]/before[i] for i in range(kw_args["bins"])]
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:463: RuntimeWarning: invalid value encountered in scalar divide
+  target_to_after_ratio = [target[i]/after[i] for i in range(kw_args["bins"])]
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:463: RuntimeWarning: divide by zero encountered in scalar divide
+  target_to_after_ratio = [target[i]/after[i] for i in range(kw_args["bins"])]
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:518: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  plt.savefig(f"{str(output_directory)}/kspi_ptetaphi_reweightings.pdf")
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:518: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  plt.savefig(f"{str(output_directory)}/kspi_ptetaphi_reweightings.pdf")
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:573: RuntimeWarning: invalid value encountered in scalar divide
+  target_to_before_ratio = [target[i]/before[i] for i in range(kw_args["bins"])]
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:574: RuntimeWarning: invalid value encountered in scalar divide
+  target_to_after_ratio = [target[i]/after[i] for i in range(kw_args["bins"])]
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:649: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  plt.savefig(f"{str(output_directory)}/kspi_pxpypz_reweightings.pdf")
+/pool/condor/dir_2623389/plot_reweighted_control_modes.py:649: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  plt.savefig(f"{str(output_directory)}/kspi_pxpypz_reweightings.pdf")
+INFO:utils:Saving plots to /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_likelihood_fit_PAPER.root
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_likelihood_fit_PAPER.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_likelihood_fit_PAPER.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_likelihood_fit_PAPER.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_likelihood_fit_PAPER.tex has been created
+INFO:utils:Saving plots to /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_likelihood_fit_ANA.root
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_likelihood_fit_ANA.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_likelihood_fit_ANA.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_likelihood_fit_ANA.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_likelihood_fit_ANA.tex has been created
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_likelihood_fit_pulls.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_likelihood_fit_pulls.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_likelihood_fit_pulls.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_likelihood_fit_pulls.tex has been created
+INFO:utils:Reduced chi-squared for 99 bins and 11 free parameters: 38.826787728318656
+TCanvas::Constructor:0: RuntimeWarning: Deleting canvas with same name: fit
+INFO:utils:Saving plots to /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_likelihood_fit_PAPER.root
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_likelihood_fit_PAPER.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_likelihood_fit_PAPER.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_likelihood_fit_PAPER.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_likelihood_fit_PAPER.tex has been created
+TROOT::Append:0: RuntimeWarning: Replacing existing TH1: pull_TH1 (Potential memory leak).
+TROOT::Append:0: RuntimeWarning: Replacing existing TH1: bad_pull_TH1 (Potential memory leak).
+INFO:utils:Saving plots to /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_likelihood_fit_ANA.root
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_likelihood_fit_ANA.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_likelihood_fit_ANA.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_likelihood_fit_ANA.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_likelihood_fit_ANA.tex has been created
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_likelihood_fit_pulls.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_likelihood_fit_pulls.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_likelihood_fit_pulls.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_likelihood_fit_pulls.tex has been created
+INFO:utils:Reduced chi-squared for 99 bins and 11 free parameters: 39.62800215302969
+input_line_283:2:59: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+ std::is_same<unsigned int, std::underlying_type<RooMinuit::Strategy>::type>::value;
+                                                          ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_284:2:59: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+ std::is_same<unsigned int, std::underlying_type<RooMinuit::PrintLevel>::type>::value;
+                                                          ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_285:7:10: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+      (*(RooMinuit**)ret) = new RooMinuit((RooAbsReal&)*(RooAbsReal*)args[0]);
+         ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_285:7:33: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+      (*(RooMinuit**)ret) = new RooMinuit((RooAbsReal&)*(RooAbsReal*)args[0]);
+                                ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_285:11:11: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+      new RooMinuit((RooAbsReal&)*(RooAbsReal*)args[0]);
+          ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_286:6:6: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+   ((RooMinuit*)obj)->setStrategy(*(int*)args[0]);
+     ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_287:7:9: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+      ((RooMinuit*)obj)->setVerbose();
+        ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_287:11:9: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+      ((RooMinuit*)obj)->setVerbose(*(bool*)args[0]);
+        ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_288:7:26: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+      new (ret) (int) (((RooMinuit*)obj)->setPrintLevel(*(int*)args[0]));
+                         ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_288:11:16: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+      (void)(((RooMinuit*)obj)->setPrintLevel(*(int*)args[0]));
+               ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_289:7:26: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+      new (ret) (int) (((RooMinuit*)obj)->migrad());
+                         ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_289:11:16: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+      (void)(((RooMinuit*)obj)->migrad());
+               ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_290:7:26: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+      new (ret) (int) (((RooMinuit*)obj)->hesse());
+                         ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_290:11:16: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+      (void)(((RooMinuit*)obj)->hesse());
+               ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+TCanvas::Constructor:0: RuntimeWarning: Deleting canvas with same name: fit
+INFO:utils:Saving plots to /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_chi2_fit_PAPER.root
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_chi2_fit_PAPER.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_chi2_fit_PAPER.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_chi2_fit_PAPER.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_chi2_fit_PAPER.tex has been created
+TROOT::Append:0: RuntimeWarning: Replacing existing TH1: pull_TH1 (Potential memory leak).
+TROOT::Append:0: RuntimeWarning: Replacing existing TH1: bad_pull_TH1 (Potential memory leak).
+INFO:utils:Saving plots to /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_chi2_fit_ANA.root
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_chi2_fit_ANA.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_chi2_fit_ANA.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_chi2_fit_ANA.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_chi2_fit_ANA.tex has been created
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_chi2_fit_pulls.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_chi2_fit_pulls.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_chi2_fit_pulls.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/positive_chi2_fit_pulls.tex has been created
+INFO:utils:Reduced chi-squared for 99 bins and 11 free parameters: 37.459379011200625
+TCanvas::Constructor:0: RuntimeWarning: Deleting canvas with same name: fit
+INFO:utils:Saving plots to /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_chi2_fit_PAPER.root
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_chi2_fit_PAPER.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_chi2_fit_PAPER.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_chi2_fit_PAPER.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_chi2_fit_PAPER.tex has been created
+TROOT::Append:0: RuntimeWarning: Replacing existing TH1: pull_TH1 (Potential memory leak).
+TROOT::Append:0: RuntimeWarning: Replacing existing TH1: bad_pull_TH1 (Potential memory leak).
+INFO:utils:Saving plots to /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_chi2_fit_ANA.root
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_chi2_fit_ANA.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_chi2_fit_ANA.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_chi2_fit_ANA.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_chi2_fit_ANA.tex has been created
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_chi2_fit_pulls.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_chi2_fit_pulls.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_chi2_fit_pulls.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kpipi/negative_chi2_fit_pulls.tex has been created
+INFO:utils:Reduced chi-squared for 99 bins and 11 free parameters: 41.00807399805331
+INFO:utils:Saving plots to /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_likelihood_fit_PAPER.root
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_likelihood_fit_PAPER.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_likelihood_fit_PAPER.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_likelihood_fit_PAPER.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_likelihood_fit_PAPER.tex has been created
+INFO:utils:Saving plots to /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_likelihood_fit_ANA.root
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_likelihood_fit_ANA.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_likelihood_fit_ANA.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_likelihood_fit_ANA.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_likelihood_fit_ANA.tex has been created
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_likelihood_fit_pulls.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_likelihood_fit_pulls.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_likelihood_fit_pulls.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_likelihood_fit_pulls.tex has been created
+INFO:utils:Reduced chi-squared for 134 bins and 12 free parameters: 2.09891635656041
+TCanvas::Constructor:0: RuntimeWarning: Deleting canvas with same name: fit
+INFO:utils:Saving plots to /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_likelihood_fit_PAPER.root
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_likelihood_fit_PAPER.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_likelihood_fit_PAPER.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_likelihood_fit_PAPER.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_likelihood_fit_PAPER.tex has been created
+TROOT::Append:0: RuntimeWarning: Replacing existing TH1: pull_TH1 (Potential memory leak).
+TROOT::Append:0: RuntimeWarning: Replacing existing TH1: bad_pull_TH1 (Potential memory leak).
+INFO:utils:Saving plots to /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_likelihood_fit_ANA.root
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_likelihood_fit_ANA.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_likelihood_fit_ANA.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_likelihood_fit_ANA.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_likelihood_fit_ANA.tex has been created
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_likelihood_fit_pulls.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_likelihood_fit_pulls.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_likelihood_fit_pulls.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_likelihood_fit_pulls.tex has been created
+INFO:utils:Reduced chi-squared for 134 bins and 12 free parameters: 2.145668606321904
+input_line_283:2:59: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+ std::is_same<unsigned int, std::underlying_type<RooMinuit::Strategy>::type>::value;
+                                                          ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_284:2:59: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+ std::is_same<unsigned int, std::underlying_type<RooMinuit::PrintLevel>::type>::value;
+                                                          ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_285:7:10: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+      (*(RooMinuit**)ret) = new RooMinuit((RooAbsReal&)*(RooAbsReal*)args[0]);
+         ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_285:7:33: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+      (*(RooMinuit**)ret) = new RooMinuit((RooAbsReal&)*(RooAbsReal*)args[0]);
+                                ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_285:11:11: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+      new RooMinuit((RooAbsReal&)*(RooAbsReal*)args[0]);
+          ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_286:6:6: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+   ((RooMinuit*)obj)->setStrategy(*(int*)args[0]);
+     ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_287:7:9: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+      ((RooMinuit*)obj)->setVerbose();
+        ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_287:11:9: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+      ((RooMinuit*)obj)->setVerbose(*(bool*)args[0]);
+        ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_288:7:26: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+      new (ret) (int) (((RooMinuit*)obj)->setPrintLevel(*(int*)args[0]));
+                         ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_288:11:16: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+      (void)(((RooMinuit*)obj)->setPrintLevel(*(int*)args[0]));
+               ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_289:7:26: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+      new (ret) (int) (((RooMinuit*)obj)->migrad());
+                         ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_289:11:16: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+      (void)(((RooMinuit*)obj)->migrad());
+               ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_290:7:26: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+      new (ret) (int) (((RooMinuit*)obj)->hesse());
+                         ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+input_line_290:11:16: warning: 'RooMinuit' is deprecated: will be removed in ROOT v6.30: Please use RooMinimizer instead of RooMinuit [-Wdeprecated-declarations]
+      (void)(((RooMinuit*)obj)->hesse());
+               ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/RooFitLegacy/RooMinuit.h:151:3: note: 'RooMinuit' has been explicitly marked deprecated here
+} R__DEPRECATED(6, 30, "Please use RooMinimizer instead of RooMinuit");
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:517:3: note: expanded from macro 'R__DEPRECATED'
+  _R__JOIN3_(_R__DEPRECATED_,MAJOR,MINOR)("will be removed in ROOT v" #MAJOR "." #MINOR ": " REASON)
+  ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:467:30: note: expanded from macro '_R__JOIN3_'
+#   define _R__JOIN3_(F,X,Y) _NAME3_(F,X,Y)
+                             ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:449:39: note: expanded from macro '_NAME3_'
+#   define _NAME3_(name1,name2,name3) name1##name2##name3
+                                      ^
+<scratch space>:69:1: note: expanded from here
+_R__DEPRECATED_630
+^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:501:37: note: expanded from macro '_R__DEPRECATED_630'
+# define _R__DEPRECATED_630(REASON) _R__DEPRECATED_LATER(REASON)
+                                    ^
+/afs/cern.ch/work/j/jhorswil/miniforge/envs/my_new_env/include/ROOT/RConfig.hxx:483:56: note: expanded from macro '_R__DEPRECATED_LATER'
+#   define _R__DEPRECATED_LATER(REASON) __attribute__((deprecated(REASON)))
+                                                       ^
+TCanvas::Constructor:0: RuntimeWarning: Deleting canvas with same name: fit
+INFO:utils:Saving plots to /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_chi2_fit_PAPER.root
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_chi2_fit_PAPER.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_chi2_fit_PAPER.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_chi2_fit_PAPER.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_chi2_fit_PAPER.tex has been created
+TROOT::Append:0: RuntimeWarning: Replacing existing TH1: pull_TH1 (Potential memory leak).
+TROOT::Append:0: RuntimeWarning: Replacing existing TH1: bad_pull_TH1 (Potential memory leak).
+INFO:utils:Saving plots to /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_chi2_fit_ANA.root
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_chi2_fit_ANA.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_chi2_fit_ANA.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_chi2_fit_ANA.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_chi2_fit_ANA.tex has been created
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_chi2_fit_pulls.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_chi2_fit_pulls.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_chi2_fit_pulls.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/positive_chi2_fit_pulls.tex has been created
+INFO:utils:Reduced chi-squared for 134 bins and 12 free parameters: 4.585667372781468
+TCanvas::Constructor:0: RuntimeWarning: Deleting canvas with same name: fit
+INFO:utils:Saving plots to /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_chi2_fit_PAPER.root
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_chi2_fit_PAPER.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_chi2_fit_PAPER.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_chi2_fit_PAPER.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_chi2_fit_PAPER.tex has been created
+TROOT::Append:0: RuntimeWarning: Replacing existing TH1: pull_TH1 (Potential memory leak).
+TROOT::Append:0: RuntimeWarning: Replacing existing TH1: bad_pull_TH1 (Potential memory leak).
+INFO:utils:Saving plots to /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_chi2_fit_ANA.root
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_chi2_fit_ANA.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_chi2_fit_ANA.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_chi2_fit_ANA.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_chi2_fit_ANA.tex has been created
+Info in <TCanvas::SaveAs>: ROOT file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_chi2_fit_pulls.root has been created
+Info in <TCanvas::Print>: pdf file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_chi2_fit_pulls.pdf has been created
+Info in <TCanvas::Print>: jpg file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_chi2_fit_pulls.jpg has been created
+Info in <TCanvas::Print>: TeX file /eos/lhcb/user/j/jhorswil/kpi_asymmetry_output/2016_magdown_mc_gbr_cluster_output/small/500/0.1/4/kspi/negative_chi2_fit_pulls.tex has been created
+INFO:utils:Reduced chi-squared for 134 bins and 12 free parameters: 6.2877551558723965

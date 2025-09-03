@@ -1,0 +1,132 @@
+% Cut optimisations
+
+Cuts
+CutsD
+CutsPCA
+CutsGA
+CutsSA
+
+% 1-dimensional likelihood ("Naive Bayes estimator"):
+% Likelihood functions describe the joint probability of the
+% observed data as a function of the parameters of the chosen
+% statistical model. It assigns a probabilistic prediction
+% of observed data y for a specific paramter value theta from
+% the output of p(y|theta). 
+
+Likelihood
+% D = decorrelated input variables. This is related to the
+% PCA technique below (correlated MV distribution -> orthogonal
+% linear combinations of original variables)
+LikelihoodD
+% PCA = PCA-transformed input variables, i.e, an orthogonal
+linear transformation into a new coordinate system
+LikelihoodPCA
+LikelihoodKDE
+LikelihoodMIX
+
+% Multidimensional likelihood and nearest-neighbour (NN) methods
+% 1) NN Initialises all 'vertices' as 'unvisited'.
+% 2) Selects an arbitrary vertex, setting it as the current
+% vertex u and marking it as visited
+% 3) Find out the shortest edge connecting u and some unvisited
+% vertex v.
+% 4) Set v as u and mark v as visited.
+% 5) If all vertexes have been visited, terminate. Else, go to
+% step 3
+
+PDERS
+PDERSD
+PDERSPCA
+PDEFoam
+% Foam boost uses generalised MVA method boosting
+PDEFoamBoost
+% K-nearest neighbour method:
+% The non-parametric classification or regression method
+% that takes an input of k closest training sample in a
+% data set. If classifying, the output of the algorithm
+% is a class membership of the vertices, whereas in
+% regression the output is the property value for the vertex,
+% i.e, the average of the values of the k nearest neighbours.
+% It can be useful to assign weights to the contributions of
+% the neighbours so that the nearest neighbours contribution
+% more e.t.c
+KNN
+
+% Linear discriminant analysis:
+% Find a linear combination of features that characterizes
+% or separates two or more class of objects or events. The
+% resulting combination may be used to classify an object
+% according to it's characteristics. It can also be used
+% for dimensionality reduction (high-D space to low-D space
+% to retain some meaningful properties of the original data
+% in the low-D space). Generalisation of Fisher's linear
+% discriminant.
+LD
+Fisher
+FisherG
+BoostedFisher
+HMatrix
+
+% Function discriminant analysis:
+% Same as above but focus on classification and
+% categorization
+
+% Minimisation of user-defined function using genetics
+FDA_GA
+FDA_SA
+FDA_MC
+FDA_MT
+FDA_GAMT
+FDA_MCMT
+
+% Neural Networks (all are feed-forward multilayer
+% perceptrons):
+% Circuit of artificial neurons or nodes with excitory or
+% inhibitory weights between them. Multilayer perceptrons (MLP)
+% related to a feedforward artificial neural network (ANN).
+% The MLPs consist of a three layer node system: an input layer,
+% hidden layer and output layer. All nodes are neurons that use
+% a nonlinear activation function to map the weighted inputs,
+% and a supervised learning technique called backpropagation.
+% This occurs by changing connection weights after each piece
+% of data is processed, based on the error between the output
+% and the expected result.
+
+MLP
+MLPBFGS
+MLPBNN
+CFMlpANN
+TMlpANN
+DNN_GPU
+DNN_CPU
+
+% Support vector machine: 
+% Supervised learning models that do classification and
+% regression analysis also. It is a very robust prediction
+% model. It assigns new objects to on category or another,
+% making it a non-probabilistic binary linear classifier.
+% On a data scatter plot, the machine could draw a curve
+% that maximally separates the two categories of data. This
+% is the kernel machine approach.
+
+SVM
+
+% Boosted decision trees:
+% Also performs regression and classification analysis,
+% which generates a prediction model in the
+% form of an ensemble of weak
+% prediction models, typically decision trees.
+% Decision tree learning involves observations about an item
+% (represented in the branches) to conclusions about the item's
+% target value (represented in the leaves). Discrete inputs sets
+% are fed to classification trees and continuous input sets are
+% fed to regression trees (reminder that regression is an
+% estimation of the relationship between a dependent variable
+% and one or more independent variables.
+
+BDT
+BDTG
+BDTB
+BDTD
+BDTF
+RuleFit

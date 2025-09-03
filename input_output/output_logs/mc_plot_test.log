@@ -1,0 +1,282 @@
+
+[1mRooFit v3.60 -- Developed by Wouter Verkerke and David Kirkby[0m 
+                Copyright (C) 2000-2013 NIKHEF, University of California & Stanford University
+                All rights reserved, please read http://roofit.sourceforge.net/license.txt
+
+
+ALL INPUT VARIABLES FROM CONFIG FILE:
+
+: 
+
+
+acp_params: 
+
+-1
+1
+
+b0_or_bs_signal: 
+
+false
+
+background_cut: 
+
+B0_DTF_M_Bc > 5450
+
+background_weights: 
+
+1.0
+
+columns_for_snapshot: 
+
+B0_DTF_M_Bc
+MLP
+Ds_M
+Dm_M
+
+combinatorial_parameters: 
+
+-0.005
+-0.01
+0.01
+
+cruijff_mean_sigmar_limits: 
+
+5273
+5387
+5360
+5373
+5
+10
+
+cut_info: 
+
+MLP
+>
+No Units
+B0_BKGCAT==0
+
+cut_range_values: 
+
+0
+1
+40
+
+cut_string_example: 
+
+MLP > 0.75
+
+dataloader_options: 
+
+nTrain_Signal=50000:nTrain_Background=50000:SplitMode=Random:NormMode=NumEvents:!V
+
+decay_tree: 
+
+TupleB02DsD_Ds2kkpi_D2kpipi/DecayTree
+
+events: 
+
+200000
+
+extra_mc_cut_strings: 
+
+B0_BKGCAT
+B0_DTF_CHI2 > 0 && z1_PIDK > 4 && z2_PIDK < 4 && z3_PIDK < 4 && p1_PIDK > 4 && p2_PIDK > 4 && p3_PIDK < 4 && B0_IPCHI2_OWNPV < 15 && Ds_M < 1983.34 && Ds_M > 1953.34 && Dm_M < 1884.65 && Dm_M > 1854.65
+
+extra_mc_cuts: 
+
+B0_BKGCAT==0 && B0_DTF_CHI2 > 0 && z1_PIDK > 4 && z2_PIDK < 4 && z3_PIDK < 4 && p1_PIDK > 4 && p2_PIDK > 4 && p3_PIDK < 4 && B0_IPCHI2_OWNPV < 15
+
+extra_rd_cut_string: 
+
+B0_DTF_CHI2 > 0 && Ds_M < 1983.34 && Ds_M > 1953.34 && Dm_M < 1884.65 && Dm_M > 1854.65
+
+factory_options: 
+
+!V:!Silent:Color:DrawProgressBar:Transformations=I;D;P;G
+D:AnalysisType=Classification
+
+fit_d_or_b: 
+
+false 
+
+id_branch: 
+
+p3_ID_CB
+
+initial_acp_minmaxres: 
+
+-0.9
+0.9
+0.15
+
+mc_or_rd: 
+
+true
+
+mc_path: 
+
+/eos/lhcb/user/j/jhorswil/B2DD_data/B2DD_runII_MC.root
+
+mean0: 
+
+1984
+1944
+1994
+
+mean1: 
+
+1980
+1944
+1994
+
+mva_name: 
+
+MLP
+
+observable_strings: 
+
+B0_DTF_M_Bc
+m
+m_{D_{s}D_{m}}
+MeV/c^{2}
+150
+5150
+5450
+50000
+
+outfile_name: 
+
+TMVA_B0_M_output.root
+
+output_root_dir: 
+
+/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/
+
+particle_id: 
+
+211
+
+peak_max: 
+
+5450
+
+peak_min: 
+
+5275
+
+plot_dir: 
+
+/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/saved_plots/
+
+plot_mc_and_data: 
+
+false
+
+plot_observable: 
+
+true
+
+rd_path: 
+
+/eos/lhcb/user/j/jhorswil/B2DD_data/B2DD_runII.root
+
+read_method_file: 
+
+/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/input_files/read_methods_b_select.txt
+
+samples: 
+
+1000
+
+sigma0: 
+
+6.5
+5
+21
+
+sigma1: 
+
+7.5
+5
+21
+
+signal_cut: 
+
+B0_DTF_M_Bc > 5150 && B0_DTF_M_Bc < 5450
+
+signal_weights: 
+
+1.0
+
+snap_output_dir: 
+
+/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/
+
+starting_yields: 
+
+100000
+1000000
+100000
+1000000
+
+variable_input_file: 
+
+/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/input_files/read_variables_b_select.txt
+
+verbose_int: 
+
+1
+
+weights_file: 
+
+/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/dataset/weights/b_mva_training_MLP.weights.xml
+
+yield_plot_selections: 
+
+true
+true
+false
+false
+false
+false
+
+
+Snapshot file already exists.
+
+Snapshot file already exists.
+
+Outputs saved to trees and paths:
+MLP_OutputTree
+/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_MC_OutputFile.root
+
+MLP_OutputTree
+/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_RD_OutputFile.root
+
+
+Applying cut: B0_BKGCAT==0
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_MC_OutputFile.root
+Applying cut: MLP > 0.75
+to ntuple: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/train_mva/output_files/root_files/MLP_MC_OutputFile.root
+Beginning fitting procedure...
+[#1] INFO:Minization -- p.d.f. provides expected number of events, including extended term in likelihood.
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+Minuit2Minimizer: Minimize with max-calls 4500 convergence for edm < 1 strategy 1
+Minuit2Minimizer : Invalid Minimum - status = 3
+FVAL  = -2.52243e+06
+Edm   = 0.0369824
+Nfcn  = 754
+Fit complete. Time taken: 
+Real time 0:00:00, CP time 0.120
+
+Fit Results: 
+(status=3,FCNmin=-2.52243e+06,EDM=0.0382812,covQual=3)
+############################################
+############ FIT DID NOT CONVERGE ##########
+############################################
+(for cut: 'MLP > 0.75'
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+RooAddPdf::b0_cruijff_signal[ b0_cruijff_yield * B0{D(s)+,D-} ] = 0.0147613
+[#1] INFO:NumericIntegration -- RooRealIntegral::init(B0{D(s)+,D-}_Int[m]) using numeric integrator RooIntegrator1D to calculate Int(m)
+---------------------------------
+CHI^2: 0.792771
+---------------------------------

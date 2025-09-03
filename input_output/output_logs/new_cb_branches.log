@@ -1,0 +1,1299 @@
+
+[1mRooFit v3.60 -- Developed by Wouter Verkerke and David Kirkby[0m 
+                Copyright (C) 2000-2013 NIKHEF, University of California & Stanford University
+                All rights reserved, please read http://roofit.sourceforge.net/license.txt
+
+
+ALL INPUT VARIABLES FROM CONFIG FILE:
+
+: 
+
+
+acp_params: 
+
+-1
+1
+
+b0_or_bs_signal: 
+
+false
+
+background_cut: 
+
+B0_DTF_M_Bc > 5450
+
+background_weights: 
+
+1.0
+
+columns_for_snapshot: 
+
+B0_DTF_M_Bc
+MLP
+Ds_M
+Dm_M
+
+combinatorial_parameters: 
+
+-0.005
+-0.01
+0.01
+
+cruijff_mean_sigmar_limits: 
+
+5273
+5387
+5360
+5373
+5
+10
+
+cut_info: 
+
+MLP
+>
+No Units
+B0_BKGCAT==0
+
+cut_range_values: 
+
+0
+1
+40
+
+cut_string_example: 
+
+MLP > 0.7
+
+dataloader_options: 
+
+nTrain_Signal=50000:nTrain_Background=50000:SplitMode=Random:NormMode=NumEvents:!V
+
+decay_tree: 
+
+TupleB02DsD_Ds2kkpi_D2kpipi/DecayTree
+
+events: 
+
+200000
+
+extra_mc_cut_strings: 
+
+B0_BKGCAT
+B0_DTF_CHI2 > 0 && z1_PIDK > 4 && z2_PIDK < 4 && z3_PIDK < 4 && p1_PIDK > 4 && p2_PIDK > 4 && p3_PIDK < 4 && B0_IPCHI2_OWNPV < 15 && Ds_M < 1983.34 && Ds_M > 1953.34 && Dm_M < 1884.65 && Dm_M > 1854.65
+
+extra_mc_cuts: 
+
+B0_BKGCAT==0 && B0_DTF_CHI2 > 0 && z1_PIDK > 4 && z2_PIDK < 4 && z3_PIDK < 4 && p1_PIDK > 4 && p2_PIDK > 4 && p3_PIDK < 4 && B0_IPCHI2_OWNPV < 15
+
+extra_rd_cut_string: 
+
+B0_DTF_CHI2 > 0 && Ds_M < 1983.34 && Ds_M > 1953.34 && Dm_M < 1884.65 && Dm_M > 1854.65
+
+factory_options: 
+
+!V:!Silent:Color:DrawProgressBar:Transformations=I;D;P;G
+D:AnalysisType=Classification
+
+fit_d_or_b: 
+
+false 
+
+id_branch: 
+
+p3_ID_CB
+
+initial_acp_minmaxres: 
+
+-0.9
+0.9
+0.15
+
+mc_or_rd: 
+
+false
+
+mc_path: 
+
+/eos/lhcb/user/j/jhorswil/B2DD_data/B2DD_runII_MC.root
+
+mean0: 
+
+1984
+1944
+1994
+
+mean1: 
+
+1980
+1944
+1994
+
+mva_name: 
+
+MLP
+
+nbins_seeded: 
+
+50
+
+new_cb_branches: 
+
+1000
+
+observable_strings: 
+
+B0_DTF_M_Bc
+m
+m_{D_{s}^{+} D^{-}}
+MeV/c^{2}
+150
+5150
+5450
+50000
+
+outfile_name: 
+
+TMVA_B0_M_output.root
+
+output_root_dir: 
+
+/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/output_files/root_files/
+
+particle_id: 
+
+211
+
+peak_max: 
+
+5450
+
+peak_min: 
+
+5275
+
+plot_dir: 
+
+/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/saved_plots/
+
+plot_mc_and_data: 
+
+false
+
+plot_method: 
+
+false
+
+plot_observable: 
+
+true
+
+rd_path: 
+
+/eos/lhcb/user/j/jhorswil/B2DD_data/B2DD_runII.root
+
+read_method_file: 
+
+/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/input_files/read_methods_b_select.txt
+
+samples: 
+
+1000
+
+sigma0: 
+
+6.5
+5
+21
+
+sigma1: 
+
+7.5
+5
+21
+
+signal_cut: 
+
+B0_DTF_M_Bc > 5150 && B0_DTF_M_Bc < 5450
+
+signal_weights: 
+
+1.0
+
+snap_output_dir: 
+
+/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/output_files/root_files/
+
+starting_yields: 
+
+100000
+1000000
+100000
+1000000
+
+variable_input_file: 
+
+/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/input_files/read_variables_b_select.txt
+
+verbose_int: 
+
+1
+
+weights_file: 
+
+/afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/output_files/dataset/weights/b_mva_training_MLP.weights.xml
+
+yield_plot_selections: 
+
+true
+false
+false
+true
+true
+true
+
+Full Araw dist file path: /afs/cern.ch/work/j/jhorswil/BDD_analysis/jhorswil_gitlab/input_output/b_selection/output_files/root_files/acp_dists.root
+
+Araw distributions file is already written. Reading from file...
+Number of entries: 1000
+b0acp: 0.000851033
+b0acp: 0.00860252
+b0acp: -0.00239386
+b0acp: -0.00368489
+b0acp: 0.00170791
+b0acp: 0.00683879
+b0acp: 4.22791e-05
+b0acp: 0.0034249
+b0acp: 0.0033336
+b0acp: 0.000424106
+b0acp: 0.00362428
+b0acp: 0.00131139
+b0acp: -0.000250522
+b0acp: 0.00155255
+b0acp: 0.00186002
+b0acp: -0.000387936
+b0acp: -0.00579721
+b0acp: -0.0037326
+b0acp: 0.000513357
+b0acp: -0.000826907
+b0acp: 0.00233869
+b0acp: -0.00280497
+b0acp: 0.00383277
+b0acp: 0.00632937
+b0acp: 0.00342203
+b0acp: 0.00330866
+b0acp: 0.00138823
+b0acp: 0.0059091
+b0acp: -0.00131307
+b0acp: -0.00407059
+b0acp: 0.00152657
+b0acp: 0.00782479
+b0acp: 0.0049563
+b0acp: 0.00373192
+b0acp: 0.00301434
+b0acp: 0.00396557
+b0acp: -0.000882277
+b0acp: -0.00590783
+b0acp: -0.00307187
+b0acp: -0.00116881
+b0acp: 0.00417831
+b0acp: -0.00526529
+b0acp: -0.00245465
+b0acp: 0.000541762
+b0acp: 0.000299449
+b0acp: 0.00389514
+b0acp: -0.00456552
+b0acp: 0.00199476
+b0acp: -0.000801756
+b0acp: 0.000261841
+b0acp: -0.0069795
+b0acp: 0.00158827
+b0acp: 0.000905989
+b0acp: -0.00269619
+b0acp: -0.00467805
+b0acp: -0.00160011
+b0acp: -9.39353e-05
+b0acp: 0.00105491
+b0acp: -0.003301
+b0acp: -0.0064482
+b0acp: -0.0052399
+b0acp: 0.000363425
+b0acp: 0.00307816
+b0acp: 0.00693256
+b0acp: 0.00312695
+b0acp: -0.000164669
+b0acp: 0.00481782
+b0acp: -0.00257226
+b0acp: -0.00216893
+b0acp: 0.00123396
+b0acp: -0.00235011
+b0acp: -0.000219318
+b0acp: 0.00364842
+b0acp: -0.00303819
+b0acp: 0.00455906
+b0acp: 0.000555041
+b0acp: 0.00120722
+b0acp: -0.0055812
+b0acp: 0.00228924
+b0acp: 0.000983152
+b0acp: -0.00186404
+b0acp: -0.00219515
+b0acp: -0.000578644
+b0acp: 0.00223732
+b0acp: -0.000192359
+b0acp: 0.00379965
+b0acp: 0.00304629
+b0acp: 0.0105447
+b0acp: -0.00352502
+b0acp: -0.000930339
+b0acp: 0.00122397
+b0acp: -0.000370784
+b0acp: 0.00562497
+b0acp: 0.0025564
+b0acp: 0.00335841
+b0acp: 0.00234238
+b0acp: -0.00565547
+b0acp: 0.000460697
+b0acp: 0.000243585
+b0acp: -0.00398712
+b0acp: 0.00273101
+b0acp: -0.00600161
+b0acp: -0.00288759
+b0acp: -0.00407052
+b0acp: -0.00596
+b0acp: -0.00288893
+b0acp: 0.0012374
+b0acp: -0.00876299
+b0acp: 0.000216244
+b0acp: -0.00559942
+b0acp: 0.00496372
+b0acp: -0.00160146
+b0acp: -0.00291423
+b0acp: -0.000402358
+b0acp: 0.000221496
+b0acp: -0.00335174
+b0acp: 0.00863867
+b0acp: -0.00236953
+b0acp: 0.00369118
+b0acp: 0.00337559
+b0acp: 0.000122894
+b0acp: 0.00324305
+b0acp: 0.00344385
+b0acp: 0.00342938
+b0acp: 0.000234387
+b0acp: 0.00247422
+b0acp: -0.000102999
+b0acp: 0.00179657
+b0acp: 0.0036598
+b0acp: 0.0041761
+b0acp: -0.000155761
+b0acp: -0.00716287
+b0acp: -0.000917096
+b0acp: 0.00906266
+b0acp: -0.0122343
+b0acp: -0.00334221
+b0acp: 0.000992135
+b0acp: 0.00155662
+b0acp: -0.00273616
+b0acp: -0.000162108
+b0acp: -0.00401095
+b0acp: 0.00352184
+b0acp: -0.00151162
+b0acp: -0.00224292
+b0acp: -0.000617474
+b0acp: 0.000313961
+b0acp: -0.00198779
+b0acp: -0.00194518
+b0acp: -0.00204341
+b0acp: -0.00221753
+b0acp: -0.00331091
+b0acp: 0.00277432
+b0acp: 0.0111304
+b0acp: 0.00116037
+b0acp: 0.000394412
+b0acp: 0.00619435
+b0acp: -5.97278e-05
+b0acp: 0.000272973
+b0acp: 0.00358227
+b0acp: -0.0053707
+b0acp: 0.0042847
+b0acp: -0.000242094
+b0acp: 0.00638578
+b0acp: 0.00176476
+b0acp: 0.000778101
+b0acp: -0.00136411
+b0acp: -0.00272808
+b0acp: -0.00369004
+b0acp: 0.00281272
+b0acp: 0.00728485
+b0acp: 0.000501223
+b0acp: 0.00648446
+b0acp: -0.00427882
+b0acp: 0.00512216
+b0acp: 0.00349779
+b0acp: 0.00495976
+b0acp: -0.00354944
+b0acp: -0.00559092
+b0acp: -0.000175224
+b0acp: 0.00664928
+b0acp: 0.00413698
+b0acp: 0.00124984
+b0acp: -0.000894472
+b0acp: -0.00333486
+b0acp: -0.00312357
+b0acp: -0.000254962
+b0acp: -0.00350847
+b0acp: 0.00135597
+b0acp: -0.00623695
+b0acp: -0.00586713
+b0acp: 0.000147056
+b0acp: -0.0044952
+b0acp: -0.00154206
+b0acp: 0.00314961
+b0acp: 0.00786706
+b0acp: -0.00402475
+b0acp: -0.000147197
+b0acp: -0.001391
+b0acp: -0.00503154
+b0acp: -0.00320299
+b0acp: -0.00810864
+b0acp: 0.000595494
+b0acp: 0.00103458
+b0acp: -0.00920337
+b0acp: -0.00162221
+b0acp: 1.81368e-05
+b0acp: 0.00429357
+b0acp: 0.00134097
+b0acp: 0.00190043
+b0acp: 0.00229237
+b0acp: -0.00489255
+b0acp: -0.00259929
+b0acp: -0.000986576
+b0acp: -0.000393472
+b0acp: -0.00379304
+b0acp: 0.00321189
+b0acp: -0.00234303
+b0acp: -0.00203772
+b0acp: 0.00718816
+b0acp: -0.00430224
+b0acp: -0.00504427
+b0acp: -0.000337167
+b0acp: -0.00532861
+b0acp: -0.00401592
+b0acp: 0.000329946
+b0acp: 0.00109012
+b0acp: 0.00379073
+b0acp: -0.00633468
+b0acp: -0.000620018
+b0acp: -0.00129851
+b0acp: 0.00142161
+b0acp: -5.67134e-05
+b0acp: -0.00268353
+b0acp: -0.00518604
+b0acp: -0.000458207
+b0acp: -0.00257631
+b0acp: 0.00607611
+b0acp: -0.00131813
+b0acp: -0.000209854
+b0acp: -0.00798222
+b0acp: 0.00274203
+b0acp: 0.00485544
+b0acp: 0.00624842
+b0acp: 0.00147302
+b0acp: -0.00210063
+b0acp: -0.000690631
+b0acp: -0.00181644
+b0acp: 0.000758371
+b0acp: -9.57185e-05
+b0acp: 0.00292232
+b0acp: 0.00768167
+b0acp: 0.00173186
+b0acp: -0.0113755
+b0acp: -0.000327492
+b0acp: -0.000831981
+b0acp: 0.00630095
+b0acp: 0.0029703
+b0acp: -0.00305584
+b0acp: -0.00211674
+b0acp: -0.00419424
+b0acp: 0.000914146
+b0acp: 0.00372013
+b0acp: 0.00137546
+b0acp: 0.00527046
+b0acp: 0.000662354
+b0acp: -0.00513322
+b0acp: -0.000247273
+b0acp: 0.00388585
+b0acp: 0.000773437
+b0acp: 0.00137674
+b0acp: -0.00495386
+b0acp: -0.00210386
+b0acp: -0.00653
+b0acp: 0.00208642
+b0acp: -0.00277884
+b0acp: 0.000684863
+b0acp: 0.00328952
+b0acp: -0.00137903
+b0acp: -0.00331363
+b0acp: 0.00173902
+b0acp: 0.00455137
+b0acp: 0.00610188
+b0acp: -0.00268885
+b0acp: 0.002289
+b0acp: -0.00329397
+b0acp: 0.00141476
+b0acp: 0.0017027
+b0acp: -0.00305429
+b0acp: -7.29123e-06
+b0acp: -0.00119376
+b0acp: -0.000187691
+b0acp: 0.00415364
+b0acp: -0.00250428
+b0acp: -0.000698838
+b0acp: -0.00776123
+b0acp: -0.00636155
+b0acp: 0.00741658
+b0acp: -0.00076424
+b0acp: -0.00487454
+b0acp: 0.00255342
+b0acp: 0.00411495
+b0acp: -0.00265806
+b0acp: 0.00359107
+b0acp: -0.00227928
+b0acp: 0.00637364
+b0acp: -0.0015948
+b0acp: 0.00286952
+b0acp: -0.00269065
+b0acp: 0.00432264
+b0acp: -0.00378298
+b0acp: 0.00298541
+b0acp: 0.00325036
+b0acp: 0.00437311
+b0acp: -0.000966862
+b0acp: 0.00194924
+b0acp: -0.00197415
+b0acp: 0.00346941
+b0acp: -0.00151931
+b0acp: 0.00104652
+b0acp: 0.00255199
+b0acp: -0.00110053
+b0acp: 0.00482452
+b0acp: 0.00561209
+b0acp: -3.4993e-05
+b0acp: 0.00265792
+b0acp: 0.000949244
+b0acp: 0.00234008
+b0acp: 0.00441691
+b0acp: 0.00292583
+b0acp: -0.00228222
+b0acp: 0.00231048
+b0acp: -0.00177929
+b0acp: -0.00460281
+b0acp: 0.00196226
+b0acp: -0.00628574
+b0acp: -0.00931872
+b0acp: 0.00158017
+b0acp: -0.00567017
+b0acp: -0.00253366
+b0acp: 0.000475383
+b0acp: -0.00577482
+b0acp: 0.0105598
+b0acp: 0.00388598
+b0acp: -0.00107188
+b0acp: -0.00258669
+b0acp: 0.0009014
+b0acp: 0.00659191
+b0acp: -0.00686344
+b0acp: 0.00123101
+b0acp: -0.00387493
+b0acp: 0.000452898
+b0acp: 0.00653597
+b0acp: 0.000843753
+b0acp: -0.00284776
+b0acp: -0.000906584
+b0acp: -0.000547143
+b0acp: 0.0028513
+b0acp: 0.00593787
+b0acp: 0.00100364
+b0acp: 0.000817619
+b0acp: -0.00250371
+b0acp: -0.00385794
+b0acp: -2.64063e-05
+b0acp: -0.00403271
+b0acp: 0.00317907
+b0acp: 0.00212058
+b0acp: 3.00131e-06
+b0acp: -0.000972335
+b0acp: -0.00158246
+b0acp: 0.00202967
+b0acp: 0.000830867
+b0acp: 0.00208808
+b0acp: 0.00861564
+b0acp: 0.00206501
+b0acp: 0.00576374
+b0acp: 0.00396034
+b0acp: -0.00424978
+b0acp: 0.00703249
+b0acp: -0.00360242
+b0acp: 0.00861821
+b0acp: 0.00238975
+b0acp: 0.00119977
+b0acp: 0.000608564
+b0acp: 0.00254693
+b0acp: -0.00350708
+b0acp: 0.00177067
+b0acp: 0.00432152
+b0acp: -0.00905483
+b0acp: 0.0051598
+b0acp: -0.00505263
+b0acp: 0.00472539
+b0acp: 0.00266497
+b0acp: 0.00551052
+b0acp: 0.0054519
+b0acp: -0.00466312
+b0acp: -0.00836924
+b0acp: -0.00268456
+b0acp: -0.00326399
+b0acp: 0.00299512
+b0acp: -0.00489057
+b0acp: 0.00537052
+b0acp: -0.000417265
+b0acp: -0.000942073
+b0acp: 0.00221158
+b0acp: 0.00112905
+b0acp: -0.0013651
+b0acp: -0.00525408
+b0acp: -0.00246292
+b0acp: -0.000124826
+b0acp: -0.000491094
+b0acp: 0.00256391
+b0acp: 0.00619858
+b0acp: -0.00505786
+b0acp: 0.00284184
+b0acp: 1.9562e-05
+b0acp: -0.00245372
+b0acp: -0.00725355
+b0acp: 0.00134074
+b0acp: 0.00530653
+b0acp: 0.00483204
+b0acp: 0.00538204
+b0acp: -0.00307213
+b0acp: 0.0083437
+b0acp: -0.00115244
+b0acp: -0.000560204
+b0acp: -0.00883893
+b0acp: -0.00292095
+b0acp: -0.00407785
+b0acp: 0.00135632
+b0acp: 0.0019293
+b0acp: -0.00252729
+b0acp: 0.000817648
+b0acp: -0.00328366
+b0acp: -0.00227422
+b0acp: 0.00344536
+b0acp: -0.00138119
+b0acp: -0.00330811
+b0acp: -0.00336646
+b0acp: 0.00305916
+b0acp: 0.000957295
+b0acp: 0.0014126
+b0acp: 0.0103526
+b0acp: -0.00418594
+b0acp: -0.00347164
+b0acp: 0.00197947
+b0acp: 0.00508133
+b0acp: 0.00639451
+b0acp: -0.00473707
+b0acp: 0.00427858
+b0acp: 0.00276612
+b0acp: 0.00822849
+b0acp: 0.000915335
+b0acp: -0.00235665
+b0acp: 0.00267338
+b0acp: 0.00484005
+b0acp: 0.00534501
+b0acp: 0.00285524
+b0acp: 0.00469074
+b0acp: 0.00316843
+b0acp: -0.00194146
+b0acp: 0.000720824
+b0acp: -0.00401856
+b0acp: 0.00154994
+b0acp: 0.00449342
+b0acp: -0.00661712
+b0acp: -0.0041937
+b0acp: -0.00117526
+b0acp: 0.00327022
+b0acp: 0.00404201
+b0acp: 0.00200339
+b0acp: 0.00284432
+b0acp: 0.00187956
+b0acp: -0.000618009
+b0acp: -0.00222057
+b0acp: -0.00755216
+b0acp: -0.00141129
+b0acp: -0.00280674
+b0acp: 0.00397777
+b0acp: 0.00914837
+b0acp: -0.000795018
+b0acp: -0.00634906
+b0acp: 0.00158916
+b0acp: -0.00361313
+b0acp: 0.00106103
+b0acp: 0.00289242
+b0acp: -0.00122697
+b0acp: 0.00445854
+b0acp: -0.00163451
+b0acp: -0.00275729
+b0acp: -0.00313732
+b0acp: 0.000780496
+b0acp: -0.00134913
+b0acp: -0.00512376
+b0acp: -0.00108321
+b0acp: 0.000791228
+b0acp: 0.00156574
+b0acp: 0.000616754
+b0acp: 0.00228343
+b0acp: -0.00150122
+b0acp: 0.00410926
+b0acp: 0.00190367
+b0acp: 0.00680672
+b0acp: 0.000703951
+b0acp: 0.00502895
+b0acp: 0.00198105
+b0acp: -0.000417599
+b0acp: 0.00348848
+b0acp: 0.0033966
+b0acp: 0.000359721
+b0acp: -0.00110384
+b0acp: -0.00198685
+b0acp: -0.00126142
+b0acp: -0.00531076
+b0acp: -0.00550555
+b0acp: 0.00186572
+b0acp: -0.002574
+b0acp: 0.000328061
+b0acp: 0.00621033
+b0acp: 0.00148323
+b0acp: 8.75227e-06
+b0acp: 0.00152725
+b0acp: -0.00476031
+b0acp: 0.00135386
+b0acp: -0.00129986
+b0acp: 0.0028612
+b0acp: -0.00261288
+b0acp: 0.00767305
+b0acp: 0.00314022
+b0acp: 0.00325114
+b0acp: 0.00595418
+b0acp: -0.00737676
+b0acp: -0.0039302
+b0acp: 0.00174005
+b0acp: 0.00188673
+b0acp: -0.00553363
+b0acp: 0.00404232
+b0acp: -0.00180338
+b0acp: -0.0019475
+b0acp: -0.00655575
+b0acp: 0.00299467
+b0acp: -0.000231098
+b0acp: -0.000159647
+b0acp: -0.00350558
+b0acp: 0.0041023
+b0acp: 0.00660731
+b0acp: 0.00266077
+b0acp: -0.00918318
+b0acp: 0.000211066
+b0acp: -0.00103423
+b0acp: 0.000488062
+b0acp: -0.000987905
+b0acp: -0.00250935
+b0acp: 0.00334347
+b0acp: -0.00125173
+b0acp: 0.00208972
+b0acp: -0.00199625
+b0acp: -0.00562227
+b0acp: 0.00504434
+b0acp: -0.00808659
+b0acp: 0.00107133
+b0acp: 0.00383665
+b0acp: -0.00083721
+b0acp: -0.00388118
+b0acp: 0.00633151
+b0acp: 0.002035
+b0acp: -0.00216758
+b0acp: 0.00184924
+b0acp: -0.00266222
+b0acp: -9.33182e-05
+b0acp: -0.00475669
+b0acp: -0.00383971
+b0acp: 0.00349113
+b0acp: 0.00359801
+b0acp: -0.00516928
+b0acp: 0.00198333
+b0acp: 0.00398233
+b0acp: -0.00334859
+b0acp: -0.00528594
+b0acp: -0.00779613
+b0acp: 0.0029584
+b0acp: -0.00317814
+b0acp: -0.000438661
+b0acp: 0.00658204
+b0acp: -0.00553622
+b0acp: -0.00181624
+b0acp: -7.82493e-06
+b0acp: 0.00102767
+b0acp: -0.00381411
+b0acp: 0.00644031
+b0acp: 0.0126302
+b0acp: -0.000617149
+b0acp: 0.00334801
+b0acp: -0.00434459
+b0acp: 0.00106099
+b0acp: 0.00207873
+b0acp: 0.00622479
+b0acp: -0.000435975
+b0acp: 0.00189698
+b0acp: -0.00189916
+b0acp: 0.00312619
+b0acp: -0.00103383
+b0acp: -0.00125796
+b0acp: -0.00225961
+b0acp: -0.000224431
+b0acp: 0.00584549
+b0acp: -0.00133176
+b0acp: 0.0121674
+b0acp: -0.00148342
+b0acp: -0.00473861
+b0acp: 0.00585034
+b0acp: -0.00339529
+b0acp: -0.00239318
+b0acp: -0.00179997
+b0acp: 0.00626476
+b0acp: 6.64421e-05
+b0acp: 0.00264034
+b0acp: -0.00571641
+b0acp: -0.000391028
+b0acp: 0.00214016
+b0acp: 0.000930536
+b0acp: 0.00156691
+b0acp: -0.00694025
+b0acp: 0.00186951
+b0acp: 0.00477147
+b0acp: 0.00246655
+b0acp: 0.00175525
+b0acp: -0.00201843
+b0acp: 0.00146387
+b0acp: -0.000904908
+b0acp: 0.00504634
+b0acp: 0.00249586
+b0acp: -0.00316967
+b0acp: 0.00165415
+b0acp: -0.0107213
+b0acp: -0.00155144
+b0acp: 0.00318436
+b0acp: -0.0103207
+b0acp: -0.00770864
+b0acp: -0.00143758
+b0acp: 0.00205502
+b0acp: 0.00363504
+b0acp: -0.00891032
+b0acp: 0.000950714
+b0acp: 0.0035858
+b0acp: 0.0033497
+b0acp: 0.00815466
+b0acp: -0.000920626
+b0acp: 0.00627045
+b0acp: -0.00151878
+b0acp: 0.00837879
+b0acp: 0.0037976
+b0acp: -0.000219505
+b0acp: 0.00558635
+b0acp: -0.000623253
+b0acp: 0.0059325
+b0acp: -0.00180339
+b0acp: 0.00170138
+b0acp: -0.00561994
+b0acp: 0.00555408
+b0acp: 0.00123688
+b0acp: 0.0051639
+b0acp: 0.000953937
+b0acp: -0.00164321
+b0acp: 0.00112832
+b0acp: 0.00124066
+b0acp: -0.00467089
+b0acp: -0.000253162
+b0acp: 0.00474945
+b0acp: -0.0065208
+b0acp: -0.00306426
+b0acp: 0.0106271
+b0acp: -0.00237051
+b0acp: 0.00849889
+b0acp: -0.00120215
+b0acp: -0.00372233
+b0acp: -0.000318015
+b0acp: -0.00223711
+b0acp: 0.00657168
+b0acp: -0.00375373
+b0acp: 0.00777562
+b0acp: -0.00562722
+b0acp: -0.000539379
+b0acp: 0.00616967
+b0acp: -0.000780667
+b0acp: -0.00587168
+b0acp: -0.00071311
+b0acp: 0.00387319
+b0acp: 0.00399691
+b0acp: -0.00300567
+b0acp: 0.00237738
+b0acp: 0.00621351
+b0acp: -0.0021905
+b0acp: 0.0024731
+b0acp: -0.00197972
+b0acp: 0.00157784
+b0acp: -0.00155037
+b0acp: -0.00617313
+b0acp: -0.00270153
+b0acp: -0.00341567
+b0acp: -0.00661743
+b0acp: -0.00226928
+b0acp: 0.000412607
+b0acp: -0.00150739
+b0acp: 0.0111331
+b0acp: -0.0033128
+b0acp: 0.00625063
+b0acp: -0.00259449
+b0acp: 0.00585315
+b0acp: -0.0046713
+b0acp: 0.00387751
+b0acp: 0.00273668
+b0acp: 0.00165725
+b0acp: -0.00128051
+b0acp: -0.00197512
+b0acp: -0.00147586
+b0acp: 0.00442015
+b0acp: -0.00403354
+b0acp: -0.000363045
+b0acp: -0.00682614
+b0acp: -0.00613263
+b0acp: -0.00396046
+b0acp: 0.00646795
+b0acp: 0.000813215
+b0acp: -0.00764937
+b0acp: 0.00395364
+b0acp: -0.00266865
+b0acp: -0.00377784
+b0acp: 0.0011873
+b0acp: 0.000677769
+b0acp: -0.00328192
+b0acp: 0.00401063
+b0acp: 0.00161811
+b0acp: 0.00435858
+b0acp: -0.00450983
+b0acp: 0.00306557
+b0acp: 0.00189892
+b0acp: 0.000693542
+b0acp: 0.000292935
+b0acp: 0.00556493
+b0acp: -0.0034146
+b0acp: -0.00502063
+b0acp: 0.00127583
+b0acp: 0.00363068
+b0acp: 0.00457046
+b0acp: -0.00249466
+b0acp: -0.00575676
+b0acp: -9.28888e-05
+b0acp: -0.00432921
+b0acp: -0.00314135
+b0acp: 0.00130074
+b0acp: -0.00483659
+b0acp: -0.00475366
+b0acp: -0.00684593
+b0acp: -0.00142327
+b0acp: 0.0027051
+b0acp: 0.00367412
+b0acp: 0.00241411
+b0acp: 0.000453432
+b0acp: 0.00297449
+b0acp: -0.00324399
+b0acp: -0.00141102
+b0acp: 0.0010228
+b0acp: 0.00350875
+b0acp: 0.00257216
+b0acp: -0.00148447
+b0acp: 0.00357289
+b0acp: -0.0011415
+b0acp: -0.00229047
+b0acp: 0.000851222
+b0acp: -0.00136147
+b0acp: 0.00221024
+b0acp: 0.000343686
+b0acp: 6.11154e-05
+b0acp: 0.00349478
+b0acp: -0.00146502
+b0acp: 0.00410183
+b0acp: 0.00773646
+b0acp: -0.000306783
+b0acp: 0.00372184
+b0acp: -0.00213561
+b0acp: 0.00397285
+b0acp: -0.000341564
+b0acp: -0.0028595
+b0acp: -0.000818658
+b0acp: -0.000663973
+b0acp: 0.00342276
+b0acp: -0.00284626
+b0acp: 0.00341585
+b0acp: -0.00090397
+b0acp: -0.00314252
+b0acp: -0.000527722
+b0acp: -0.00245672
+b0acp: -0.00104607
+b0acp: -0.0018881
+b0acp: -0.000296261
+b0acp: 0.00574858
+b0acp: 0.00110507
+b0acp: 0.00361329
+b0acp: -0.000104509
+b0acp: -0.00195079
+b0acp: -0.000333776
+b0acp: -0.00517666
+b0acp: 0.00638483
+b0acp: 0.00595504
+b0acp: -0.00249499
+b0acp: -0.00351014
+b0acp: -0.00153326
+b0acp: 0.00574133
+b0acp: 0.00158288
+b0acp: -0.00031103
+b0acp: 0.000991397
+b0acp: 0.0072972
+b0acp: -0.000666425
+b0acp: -0.00193633
+b0acp: -0.00488211
+b0acp: -0.000620421
+b0acp: -0.00180052
+b0acp: -0.00377557
+b0acp: 0.00519653
+b0acp: 0.00589066
+b0acp: 0.00524001
+b0acp: 0.000228649
+b0acp: -0.00358847
+b0acp: -0.00417674
+b0acp: -0.00134894
+b0acp: 0.00113847
+b0acp: 0.00434767
+b0acp: -0.00405352
+b0acp: -0.0120591
+b0acp: 0.00185028
+b0acp: 0.00492482
+b0acp: 0.00124203
+b0acp: -0.00439329
+b0acp: -0.00352841
+b0acp: -0.00698734
+b0acp: 0.00133769
+b0acp: -0.00760864
+b0acp: 0.00280139
+b0acp: -0.00300177
+b0acp: -0.00272285
+b0acp: -0.0071205
+b0acp: -0.00125445
+b0acp: -0.0048859
+b0acp: -0.00142828
+b0acp: -0.00569633
+b0acp: 0.00757083
+b0acp: 0.00244915
+b0acp: -0.00573465
+b0acp: 0.00115102
+b0acp: -0.00241152
+b0acp: 0.00415045
+b0acp: 0.00549426
+b0acp: -0.00318863
+b0acp: 0.00296797
+b0acp: 0.00299517
+b0acp: 0.00544335
+b0acp: -0.00359327
+b0acp: 0.00512651
+b0acp: -0.00282328
+b0acp: 0.00264357
+b0acp: 0.00165632
+b0acp: -0.000886178
+b0acp: 0.00175768
+b0acp: -0.00224813
+b0acp: -0.00216667
+b0acp: -6.82189e-05
+b0acp: -0.00185461
+b0acp: 0.00700877
+b0acp: -0.00105403
+b0acp: 0.00164613
+b0acp: -0.00158222
+b0acp: 0.000993652
+b0acp: 0.00717939
+b0acp: -0.000814369
+b0acp: 0.000893975
+b0acp: 0.00385587
+b0acp: 0.00195665
+b0acp: 0.00240069
+b0acp: 0.0018406
+b0acp: -0.0106949
+b0acp: 0.00198637
+b0acp: -0.000836355
+b0acp: -0.00229134
+b0acp: 0.00188678
+b0acp: 0.00331629
+b0acp: -0.00307789
+b0acp: 0.005676
+b0acp: -0.000853571
+b0acp: -0.00285097
+b0acp: -0.00120626
+b0acp: -0.00355065
+b0acp: -0.0051667
+b0acp: 0.000243234
+b0acp: -0.00245755
+b0acp: -4.783e-05
+b0acp: 0.00907932
+b0acp: -0.00395173
+b0acp: 0.000205449
+b0acp: -0.000956811
+b0acp: -0.00210881
+b0acp: 0.00655275
+b0acp: -0.00766371
+b0acp: -0.00442532
+b0acp: -0.00365415
+b0acp: 0.00421903
+b0acp: -0.000314477
+b0acp: 0.00695538
+b0acp: -0.00368917
+b0acp: -0.0080294
+b0acp: 0.000363665
+b0acp: 0.00545484
+b0acp: 0.00634963
+b0acp: 0.0102164
+b0acp: 0.00362185
+b0acp: -0.00123443
+b0acp: -0.00354127
+b0acp: 0.00135894
+b0acp: -0.00515485
+b0acp: 0.000944389
+b0acp: -0.000867286
+b0acp: 0.00137625
+b0acp: 0.00561705
+b0acp: -0.0048577
+b0acp: 0.000518716
+b0acp: -0.00228708
+b0acp: 0.000957951
+b0acp: -0.00185441
+b0acp: 4.13221e-05
+b0acp: -0.0046345
+b0acp: -0.0013515
+b0acp: -0.00811635
+b0acp: 0.00708102
+b0acp: 0.00789642
+b0acp: -0.00171336
+b0acp: -0.000627264
+b0acp: 0.00114583
+b0acp: 0.00182294
+b0acp: -0.00440108
+b0acp: 0.0106374
+b0acp: 0.000705289
+b0acp: -0.000272892
+b0acp: -0.00377269
+b0acp: 0.00543694
+b0acp: 0.00310587
+b0acp: 0.00588901
+b0acp: -0.00264171
+b0acp: -0.000799163
+b0acp: 0.00806659
+b0acp: 0.00423747
+b0acp: 0.00287255
+b0acp: -0.00422053
+b0acp: -0.000789732
+b0acp: 0.0017552
+b0acp: 0.00572465
+b0acp: 0.00287258
+b0acp: 0.00557295
+b0acp: 0.00528309
+b0acp: 0.000972746
+b0acp: -0.00286427
+b0acp: -0.00232704
+b0acp: -0.00125233
+b0acp: 0.000902511
+b0acp: 0.00765849
+b0acp: -0.000846447
+b0acp: -0.00361606
+b0acp: 0.00589249
+b0acp: -0.00913899
+b0acp: 0.00234236
+b0acp: 0.00392405
+b0acp: 0.00320938
+b0acp: -0.0034438
+b0acp: 0.00421067
+b0acp: -0.00184148
+b0acp: -0.00637344
+b0acp: -0.00798263
+b0acp: 0.000293923
+b0acp: 0.00263004
+b0acp: 0.000855929
+b0acp: -0.00303309
+b0acp: -0.000498975
+b0acp: -0.00631209
+b0acp: 0.00111323
+b0acp: 0.00698352
+b0acp: -0.000999573
+b0acp: -0.000159354
+b0acp: -0.00227801
+b0acp: -0.00737656
+b0acp: -0.00367702
+b0acp: 0.00308513
+b0acp: -0.00494987
+b0acp: 0.00503148
+b0acp: -0.00327166
+b0acp: -0.00142179
+b0acp: 1.69435e-05
+b0acp: -0.000932336
+b0acp: -0.00346868
+b0acp: -0.000599212
+b0acp: 0.00112718
+b0acp: -0.00439653
+b0acp: 0.00691505
+
+B0 A_raw mean: 0.000179896
+B0 A_raw standard deviation: 0.00398426
+ FCN=36.6877 FROM MINOS     STATUS=SUCCESSFUL     41 CALLS         181 TOTAL
+                     EDM=4.0697e-12    STRATEGY= 1      ERROR MATRIX ACCURATE 
+  EXT PARAMETER                                   STEP         FIRST   
+  NO.   NAME      VALUE            ERROR          SIZE      DERIVATIVE 
+   1  Constant     4.95709e+01   1.94475e+00  -2.76644e-02   4.72548e-07
+   2  Mean         1.66215e-04   1.28024e-04  -2.18586e-09  -2.86888e-02
+   3  Sigma        4.00576e-03   9.48204e-05   9.48204e-05  -1.26457e-03
+                               ERR DEF= 0.5
+B0 A_raw error mean: 0.00408476
+B0 A_raw error standard deviation: 1.88937e-07
+ FCN=177.642 FROM MINOS     STATUS=SUCCESSFUL     41 CALLS         198 TOTAL
+                     EDM=2.38848e-10    STRATEGY= 1      ERROR MATRIX ACCURATE 
+  EXT PARAMETER                                   STEP         FIRST   
+  NO.   NAME      VALUE            ERROR          SIZE      DERIVATIVE 
+   1  Constant     8.26407e+01   3.21184e+00  -3.85826e-02   7.91325e-08
+   2  Mean         4.08476e-03   5.86447e-09  -8.26995e-13  -4.32578e+03
+   3  Sigma        1.84977e-07   4.19211e-09   4.19211e-09  -1.77500e-02
+                               ERR DEF= 0.5
+Bs A_raw mean: 0.00161748
+Bs A_raw standard deviation: 0.0523872
+ FCN=30.6721 FROM MINOS     STATUS=SUCCESSFUL     41 CALLS         181 TOTAL
+                     EDM=2.02288e-08    STRATEGY= 1      ERROR MATRIX ACCURATE 
+  EXT PARAMETER                                   STEP         FIRST   
+  NO.   NAME      VALUE            ERROR          SIZE      DERIVATIVE 
+   1  Constant     5.73600e+01   2.23242e+00  -2.77992e-02  -1.22035e-06
+   2  Mean         1.42135e-03   1.65311e-03   1.24703e-07   2.95989e-02
+   3  Sigma        5.20987e-02   1.18758e-03   1.18758e-03   1.42488e-02
+                               ERR DEF= 0.5
+Bs A_raw error mean: 0.051567
+Bs A_raw error standard deviation: 9.73015e-05
+ FCN=160.289 FROM MINOS     STATUS=SUCCESSFUL     41 CALLS         193 TOTAL
+                     EDM=1.11793e-06    STRATEGY= 1      ERROR MATRIX ACCURATE 
+  EXT PARAMETER                                   STEP         FIRST   
+  NO.   NAME      VALUE            ERROR          SIZE      DERIVATIVE 
+   1  Constant     7.92258e+01   3.07011e+00  -3.62618e-02   3.62582e-07
+   2  Mean         5.15667e-02   3.03705e-06  -2.59358e-11   8.12261e-01
+   3  Sigma        9.59899e-05   2.14794e-06   2.14794e-06  -4.00420e-04
+                               ERR DEF= 0.5
